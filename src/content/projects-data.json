@@ -144,34 +144,40 @@
     "featured": true,
     "order": 5,
     "technologies": ["WordPress", "WooCommerce"],
-    "thumbnail": "/images/projects/wordpress/wordpress-keysmith.png",
+    "thumbnail": "/images/projects/wordpress/wordpress-fine-work.png",
     "gallery": [
-      "/images/projects/wordpress/wordpress-keysmith.png",
       "/images/projects/wordpress/wordpress-fine-work.png",
-      "/images/projects/wordpress/wordpress-buddy-office.png"
+      "/images/projects/wordpress/wordpress-buddy-office.png",
+      "/images/projects/wordpress/wordpress-keysmith.png",
+      "/images/projects/wordpress/wordpress-thanakorn-product.png",
+      "/images/projects/wordpress/wordpress-dgs.png",
+      "/images/projects/wordpress/wordpress-rida-thailand.png",
+      "/images/projects/wordpress/wordpress-vanontour-putawan.png"
     ],
     "en": {
       "title": "WordPress Websites",
       "category": "Corporate Website & E-Commerce",
-      "summary": "WordPress corporate and e-commerce websites for business presentation and online sales.",
-      "overview": "Developed WordPress corporate websites and e-commerce websites for business clients. The websites support business information presentation and online product sales.",
+      "summary": "A collection of WordPress corporate and e-commerce websites developed for business clients across different industries.",
+      "overview": "Developed WordPress corporate websites and e-commerce websites for business clients. The projects cover business information presentation, product catalogs, and online sales — including sites such as Fine Work Group, Buddy Office, Thanakorn Product, DGS, Rida Thailand, Van On Tour Putawan, and a local service business website.",
       "features": [
         "Corporate website development",
         "Business information presentation",
-        "E-commerce website development",
-        "Online product sales support"
+        "E-commerce and product catalog websites",
+        "Online product sales support",
+        "Multi-industry WordPress builds for business clients"
       ]
     },
     "th": {
       "title": "เว็บไซต์ WordPress",
       "category": "เว็บไซต์องค์กรและ E-Commerce",
-      "summary": "เว็บไซต์ WordPress สำหรับองค์กรและ E-Commerce เพื่อนำเสนอธุรกิจและขายสินค้าออนไลน์",
-      "overview": "พัฒนาเว็บไซต์ WordPress สำหรับองค์กรและเว็บไซต์ E-Commerce ให้กับลูกค้าธุรกิจ รองรับการนำเสนอข้อมูลธุรกิจและการจำหน่ายสินค้าออนไลน์",
+      "summary": "ชุดเว็บไซต์ WordPress สำหรับองค์กรและ E-Commerce ที่พัฒนาให้ลูกค้าธุรกิจหลายประเภท",
+      "overview": "พัฒนาเว็บไซต์ WordPress สำหรับองค์กรและเว็บไซต์ E-Commerce ให้กับลูกค้าธุรกิจ รองรับการนำเสนอข้อมูลธุรกิจ แคตตาล็อกสินค้า และการจำหน่ายสินค้าออนไลน์ รวมผลงานเช่น Fine Work Group, Buddy Office, Thanakorn Product, DGS, Rida Thailand, Van On Tour Putawan และเว็บไซต์ธุรกิจบริการท้องถิ่น",
       "features": [
         "พัฒนาเว็บไซต์องค์กร",
         "จัดทำเว็บไซต์นำเสนอข้อมูลธุรกิจ",
-        "พัฒนาเว็บไซต์ E-Commerce",
-        "รองรับการจำหน่ายสินค้าออนไลน์"
+        "พัฒนาเว็บไซต์ E-Commerce และแคตตาล็อกสินค้า",
+        "รองรับการจำหน่ายสินค้าออนไลน์",
+        "พัฒนาเว็บไซต์ WordPress ให้ลูกค้าธุรกิจหลายประเภท"
       ]
     }
   },
