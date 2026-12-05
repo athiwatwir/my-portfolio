@@ -10,6 +10,8 @@ const localizedText = z.object({
   features: z.array(z.string()),
   problem: z.string().optional(),
   solution: z.string().optional(),
+  concept: z.string().optional(),
+  architecture: z.string().optional(),
   responsibilities: z.array(z.string()).optional(),
 });
 

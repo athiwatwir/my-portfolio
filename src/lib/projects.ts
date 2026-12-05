@@ -20,6 +20,8 @@ export type LocalizedProject = {
   features: string[];
   problem?: string;
   solution?: string;
+  concept?: string;
+  architecture?: string;
   responsibilities?: string[];
 };
 
@@ -56,6 +58,8 @@ export function localizeProject(
     features: localized.features,
     problem: localized.problem,
     solution: localized.solution,
+    concept: localized.concept,
+    architecture: localized.architecture,
     responsibilities: localized.responsibilities,
   };
 }

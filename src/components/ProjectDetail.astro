@@ -88,6 +88,37 @@ const { lang, project, related } = Astro.props;
           </div>
         </section>
 
+        {
+          (project.concept || project.architecture) && (
+            <section class="space-y-8">
+              {
+                project.concept && (
+                  <div>
+                    <h2 class="font-display text-2xl font-semibold text-primary">
+                      {t(lang, 'project.concept')}
+                    </h2>
+                    <p class="mt-4 text-base leading-relaxed text-muted md:text-lg">
+                      {project.concept}
+                    </p>
+                  </div>
+                )
+              }
+              {
+                project.architecture && (
+                  <div>
+                    <h2 class="font-display text-2xl font-semibold text-primary">
+                      {t(lang, 'project.architecture')}
+                    </h2>
+                    <p class="mt-4 text-base leading-relaxed text-muted md:text-lg">
+                      {project.architecture}
+                    </p>
+                  </div>
+                )
+              }
+            </section>
+          )
+        }
+
         <section>
           <h2 class="font-display text-2xl font-semibold text-primary">
             {t(lang, 'project.features')}

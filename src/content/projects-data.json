@@ -15,10 +15,19 @@
       "category": "Ferry Booking & Management System",
       "summary": "A ferry booking and management system supporting sailing schedules, passenger ticket sales, and online payments.",
       "overview": "A ferry booking and management system developed to support ferry operations. The system covers sailing schedule management, passenger ticket sales, and online payment integrations through 2C2P and Omise.",
+      "problem": "Ferry businesses need a reliable digital flow for schedules, ticket sales and online payments.",
+      "solution": "Built a booking and operations system that connects sailing schedules, ticket sales and payment gateways in one workflow.",
+      "concept": "Designed around real ferry operations: manage sailing schedules, sell passenger tickets and complete payments online through integrated payment gateways.",
+      "architecture": "Built with Laravel and MySQL for core business logic and data management, with API integrations to 2C2P and Omise for online payment processing.",
       "features": [
         "Ferry sailing schedule management",
         "Passenger ticket sales management",
         "Online payment integration with 2C2P and Omise"
+      ],
+      "responsibilities": [
+        "Developed ferry booking and operations workflows",
+        "Integrated sailing schedule and ticket sales processes",
+        "Connected online payment services through 2C2P and Omise"
       ]
     },
     "th": {
@@ -26,9 +35,18 @@
       "category": "ระบบจองและบริหารจัดการการเดินเรือ",
       "summary": "ระบบจองและบริหารจัดการการเดินเรือ ครอบคลุมตารางเดินเรือ การจำหน่ายตั๋ว และการชำระเงินออนไลน์",
       "overview": "ระบบจองและบริหารจัดการการเดินเรือ พัฒนาขึ้นเพื่อรองรับกระบวนการดำเนินงานของธุรกิจเรือโดยสาร ครอบคลุมการจัดการตารางเดินเรือ การจำหน่ายตั๋วโดยสาร และการเชื่อมต่อระบบชำระเงินออนไลน์ผ่าน 2C2P และ Omise",
+      "problem": "ธุรกิจเรือโดยสารต้องการระบบดิจิทัลที่เชื่อถือได้สำหรับตารางเดินเรือ การจำหน่ายตั๋ว และการชำระเงินออนไลน์",
+      "solution": "พัฒนาระบบจองและบริหารงานที่เชื่อมตารางเดินเรือ การจำหน่ายตั๋ว และช่องทางชำระเงินให้อยู่ใน Workflow เดียวกัน",
+      "concept": "ออกแบบตามกระบวนการทำงานจริงของธุรกิจเรือโดยสาร ตั้งแต่จัดการตารางเดินเรือ จำหน่ายตั๋วโดยสาร ไปจนถึงการชำระเงินออนไลน์ผ่าน Payment Gateway",
+      "architecture": "พัฒนาด้วย Laravel และ MySQL สำหรับ Business Logic และการจัดการข้อมูล พร้อมเชื่อมต่อ API ของ 2C2P และ Omise สำหรับรับชำระเงินออนไลน์",
       "features": [
         "จัดการตารางเดินเรือ",
         "จัดการการจำหน่ายตั๋วโดยสาร",
+        "เชื่อมต่อระบบชำระเงินออนไลน์ผ่าน 2C2P และ Omise"
+      ],
+      "responsibilities": [
+        "พัฒนา Workflow การจองและการดำเนินงานของธุรกิจเรือโดยสาร",
+        "เชื่อมต่อกระบวนการตารางเดินเรือและการจำหน่ายตั๋ว",
         "เชื่อมต่อระบบชำระเงินออนไลน์ผ่าน 2C2P และ Omise"
       ]
     }
@@ -49,10 +67,22 @@
       "category": "Ferry Booking & Management System",
       "summary": "A ferry booking and management system for sailing schedules, ticket sales, and online payment workflows.",
       "overview": "A ferry booking and management system developed to support ferry operations. The system covers sailing schedule management, passenger ticket sales, and online payment integrations through 2C2P and Omise.",
+      "problem": "Ferry operations needed a digital system to manage sailing schedules, sell passenger tickets, and process online payments reliably.",
+      "solution": "Built a separated backend administration layer and a public booking frontend so operations staff can manage schedules and tickets while customers book and pay online.",
+      "concept": "Separated internal operations from the customer booking experience. Admin systems handle schedules and tickets, while the public frontend focuses on route selection, booking and payment.",
+      "architecture": "Backend administration systems manage ferry operations data and business logic with Laravel, MySQL and payment API integrations. The public frontend provides the customer booking experience and connects to the backend services.",
       "features": [
         "Ferry sailing schedule management",
         "Passenger ticket sales management",
-        "Online payment integration with 2C2P and Omise"
+        "Online payment integration with 2C2P and Omise",
+        "Admin backend for ferry operations",
+        "Public booking frontend"
+      ],
+      "responsibilities": [
+        "Developed backend administration systems for ferry operations",
+        "Built the public booking frontend",
+        "Integrated sailing schedule, ticket sales and payment workflows",
+        "Connected online payment services through 2C2P and Omise"
       ]
     },
     "th": {
@@ -60,9 +90,21 @@
       "category": "ระบบจองและบริหารจัดการการเดินเรือ",
       "summary": "ระบบจองและบริหารจัดการการเดินเรือสำหรับตารางเดินเรือ การจำหน่ายตั๋ว และการชำระเงินออนไลน์",
       "overview": "ระบบจองและบริหารจัดการการเดินเรือ พัฒนาขึ้นเพื่อรองรับกระบวนการดำเนินงานของธุรกิจเรือโดยสาร ครอบคลุมการจัดการตารางเดินเรือ การจำหน่ายตั๋วโดยสาร และการเชื่อมต่อระบบชำระเงินออนไลน์ผ่าน 2C2P และ Omise",
+      "problem": "ธุรกิจเรือโดยสารต้องการระบบดิจิทัลสำหรับจัดการตารางเดินเรือ จำหน่ายตั๋วโดยสาร และรับชำระเงินออนไลน์ได้อย่างน่าเชื่อถือ",
+      "solution": "แยกส่วน Backend สำหรับงานบริหารจัดการ และ Frontend สำหรับลูกค้าจองตั๋วออนไลน์ เพื่อรองรับทั้งการทำงานภายในและการจองผ่านหน้าเว็บ",
+      "concept": "แยกงานหลังบ้านออกจากประสบการณ์การจองของลูกค้า ระบบ Admin ดูแลตารางเดินเรือและตั๋ว ส่วน Frontend เน้นการเลือกเส้นทาง จองตั๋ว และชำระเงิน",
+      "architecture": "ระบบ Backend ใช้ Laravel, MySQL และการเชื่อมต่อ Payment API สำหรับงานบริหารและ Business Logic ส่วน Frontend เป็นหน้าจองของลูกค้าที่เชื่อมต่อกับบริการฝั่ง Backend",
       "features": [
         "จัดการตารางเดินเรือ",
         "จัดการการจำหน่ายตั๋วโดยสาร",
+        "เชื่อมต่อระบบชำระเงินออนไลน์ผ่าน 2C2P และ Omise",
+        "ระบบหลังบ้านสำหรับงานบริหารการเดินเรือ",
+        "หน้าเว็บจองตั๋วสำหรับลูกค้า"
+      ],
+      "responsibilities": [
+        "พัฒนาระบบ Backend สำหรับงานบริหารจัดการการเดินเรือ",
+        "พัฒนา Frontend สำหรับการจองตั๋วของลูกค้า",
+        "เชื่อมต่อ Workflow ตารางเดินเรือ การจำหน่ายตั๋ว และการชำระเงิน",
         "เชื่อมต่อระบบชำระเงินออนไลน์ผ่าน 2C2P และ Omise"
       ]
     }
@@ -72,32 +114,56 @@
     "slug": "clickclass",
     "featured": true,
     "order": 3,
-    "technologies": [],
+    "technologies": ["Backend API", "Frontend Web Application", "Cloudflare R2"],
     "thumbnail": "/images/projects/clickclass/clickclass-web.png",
     "gallery": [
       "/images/projects/clickclass/clickclass-web.png",
       "/images/projects/clickclass/clickclass-admin.png"
     ],
     "en": {
-      "title": "Online Tutoring Platform",
+      "title": "ClickClass Tutor",
       "category": "Education / E-Learning Platform",
-      "summary": "An online tutoring platform for course administration, lesson management, and student information.",
-      "overview": "An online tutoring platform developed to support learning management, including course administration, lesson management, and student information management.",
+      "summary": "An online tutoring platform for course, lesson and student management, with Cloudflare R2 for file storage.",
+      "overview": "ClickClass Tutor is an online tutoring platform developed to support learning management, including course administration, lesson management and student information management. The platform uses a separated backend and frontend design, with Cloudflare R2 for storing learning-related files and media.",
+      "problem": "Tutoring businesses need a centralized system to manage courses, lessons, student data and learning files instead of handling operations manually.",
+      "solution": "Developed a full-stack tutoring platform with a backend service for learning data and administration, a frontend application for course and student workflows, and Cloudflare R2 for scalable file storage.",
+      "concept": "Built as a learning operations platform: manage courses, lessons and students in one place, while using Cloudflare R2 to store and serve learning files and media without relying only on local server storage.",
+      "architecture": "Separated into a backend API for business logic and data management, a frontend web application for users and administrators, and Cloudflare R2 for object storage of platform files and media.",
       "features": [
         "Course management",
         "Lesson management",
-        "Student information management"
+        "Student information management",
+        "File and media storage with Cloudflare R2",
+        "Separated backend and frontend applications"
+      ],
+      "responsibilities": [
+        "Developed the backend service for tutoring platform data and administration",
+        "Developed the frontend application for course, lesson and student workflows",
+        "Integrated Cloudflare R2 for file and media storage",
+        "Structured the platform as separate backend and frontend applications"
       ]
     },
     "th": {
-      "title": "แพลตฟอร์มการเรียนออนไลน์",
+      "title": "ClickClass Tutor",
       "category": "แพลตฟอร์มการศึกษา / E-Learning",
-      "summary": "แพลตฟอร์มการเรียนออนไลน์สำหรับจัดการคอร์ส บทเรียน และข้อมูลผู้เรียน",
-      "overview": "ระบบแพลตฟอร์มการเรียนออนไลน์ พัฒนาขึ้นเพื่อรองรับการบริหารจัดการการเรียนการสอน ครอบคลุมการจัดการคอร์สเรียน บทเรียน และข้อมูลผู้เรียน",
+      "summary": "แพลตฟอร์มการเรียนออนไลน์สำหรับจัดการคอร์ส บทเรียน และผู้เรียน พร้อมใช้ Cloudflare R2 จัดเก็บไฟล์",
+      "overview": "ClickClass Tutor เป็นแพลตฟอร์มการเรียนออนไลน์ พัฒนาขึ้นเพื่อรองรับการบริหารจัดการการเรียนการสอน ครอบคลุมการจัดการคอร์สเรียน บทเรียน และข้อมูลผู้เรียน โดยแยก Backend กับ Frontend และใช้ Cloudflare R2 สำหรับจัดเก็บไฟล์และสื่อที่เกี่ยวข้องกับการเรียน",
+      "problem": "ธุรกิจสอนพิเศษต้องการระบบศูนย์กลางสำหรับจัดการคอร์ส บทเรียน ข้อมูลผู้เรียน และไฟล์ประกอบการเรียน แทนการบริหารงานแบบแยกส่วนด้วยมือ",
+      "solution": "พัฒนาแพลตฟอร์มแบบ Full-stack โดยมี Backend สำหรับข้อมูลและการบริหารระบบ Frontend สำหรับ Workflow ของคอร์สและผู้เรียน และใช้ Cloudflare R2 สำหรับจัดเก็บไฟล์อย่างยืดหยุ่น",
+      "concept": "ออกแบบเป็นระบบบริหารการเรียนการสอนในที่เดียว จัดการคอร์ส บทเรียน และผู้เรียน พร้อมใช้ Cloudflare R2 เก็บและให้บริการไฟล์/สื่อการเรียน โดยไม่พึ่งการเก็บไฟล์บนเซิร์ฟเวอร์เพียงอย่างเดียว",
+      "architecture": "แยกเป็น Backend API สำหรับ Business Logic และการจัดการข้อมูล Frontend Web Application สำหรับผู้ใช้งานและผู้ดูแลระบบ และ Cloudflare R2 สำหรับ Object Storage ของไฟล์และสื่อในระบบ",
       "features": [
         "จัดการคอร์สเรียน",
         "จัดการบทเรียน",
-        "จัดการข้อมูลผู้เรียน"
+        "จัดการข้อมูลผู้เรียน",
+        "จัดเก็บไฟล์และสื่อด้วย Cloudflare R2",
+        "แยกโครงสร้าง Backend และ Frontend"
+      ],
+      "responsibilities": [
+        "พัฒนา Backend สำหรับข้อมูลและการบริหารแพลตฟอร์มการเรียน",
+        "พัฒนา Frontend สำหรับ Workflow ของคอร์ส บทเรียน และผู้เรียน",
+        "เชื่อมต่อ Cloudflare R2 สำหรับจัดเก็บไฟล์และสื่อ",
+        "จัดโครงสร้างระบบแยกเป็น Backend และ Frontend"
       ]
     }
   },
@@ -106,7 +172,7 @@
     "slug": "lovethaihome",
     "featured": true,
     "order": 4,
-    "technologies": [],
+    "technologies": ["Backend API", "Frontend Web Application", "Multi-site Architecture"],
     "thumbnail": "/images/projects/lovethaihome/web-01.png",
     "gallery": [
       "/images/projects/lovethaihome/web-01.png",
@@ -116,25 +182,45 @@
     "en": {
       "title": "Lovethaihome",
       "category": "Real Estate Platform",
-      "summary": "A real estate website and property management system for sale and rental listings.",
-      "overview": "Developed and maintained a real estate website and its property management system. The platform supports property information management, sale and rental listings, image management, and property data administration.",
+      "summary": "A real estate platform with a central backend agent that serves multiple frontend websites.",
+      "overview": "Developed and maintained a real estate website and property management system. The core idea is a central backend agent that manages property data once, then serves multiple frontend websites for sale and rental presentation.",
+      "problem": "Real estate operations needed one source of property data that could support several customer-facing websites without duplicating management work.",
+      "solution": "Built a central backend office/agent for property administration and connected multiple frontend websites that reuse the same property data for listings and presentation.",
+      "concept": "Designed as a multi-site real estate platform. The backend acts as a shared agent for property assets, listings and media, while multiple websites consume that data for different customer-facing channels.",
+      "architecture": "A central backend API/office system manages property information, listings and media. Multiple frontend websites connect to this shared backend agent so several sites can use the same property data and administration workflows.",
       "features": [
+        "Central backend agent for property data",
+        "Multiple frontend websites sharing one data source",
         "Property asset information management",
         "Property sale and rental listings",
-        "Property image management",
-        "Real estate data administration"
+        "Property image management"
+      ],
+      "responsibilities": [
+        "Developed and maintained the central backend agent for property administration",
+        "Developed frontend websites that consume shared property data",
+        "Supported multi-site sale and rental listing workflows from one backend"
       ]
     },
     "th": {
       "title": "Lovethaihome",
       "category": "แพลตฟอร์มอสังหาริมทรัพย์",
-      "summary": "เว็บไซต์และระบบจัดการสินทรัพย์อสังหาริมทรัพย์สำหรับประกาศขายและเช่า",
-      "overview": "พัฒนาและดูแลเว็บไซต์อสังหาริมทรัพย์ พร้อมระบบจัดการข้อมูลสินทรัพย์ รองรับการจัดการข้อมูลอสังหาริมทรัพย์ ประกาศขายและเช่า รวมถึงการจัดการรูปภาพและข้อมูลอสังหาริมทรัพย์",
+      "summary": "แพลตฟอร์มอสังหาริมทรัพย์ที่ออกแบบให้ Backend ทำหน้าที่เป็น Agent กลาง ให้หลายเว็บไซต์ใช้งานร่วมกัน",
+      "overview": "พัฒนาและดูแลเว็บไซต์อสังหาริมทรัพย์ พร้อมระบบจัดการข้อมูลสินทรัพย์ โดยแนวคิดหลักคือมี Backend Agent กลางจัดการข้อมูลทรัพย์สินที่เดียว แล้วให้ Frontend หลายเว็บไซต์นำไปใช้แสดงประกาศขายและเช่า",
+      "problem": "ธุรกิจอสังหาริมทรัพย์ต้องการแหล่งข้อมูลทรัพย์สินศูนย์กลางที่รองรับหลายเว็บไซต์ โดยไม่ต้องจัดการข้อมูลซ้ำซ้อนในแต่ละเว็บ",
+      "solution": "พัฒนาระบบ Backend สำนักงาน/Agent กลางสำหรับบริหารข้อมูลอสังหาริมทรัพย์ และเชื่อมต่อ Frontend หลายเว็บไซต์ให้ใช้ข้อมูลชุดเดียวกัน",
+      "concept": "ออกแบบแบบ Multi-site โดยให้ Backend ทำหน้าที่เป็น Agent กลางดูแลสินทรัพย์ ประกาศ และรูปภาพ แล้วให้หลายเว็บไซต์นำไปใช้งานตามช่องทางลูกค้าของแต่ละเว็บ",
+      "architecture": "มี Backend API/ระบบสำนักงานเป็นศูนย์กลางจัดการข้อมูลอสังหาริมทรัพย์ ประกาศ และสื่อรูปภาพ ส่วน Frontend หลายเว็บไซต์เชื่อมต่อ Agent กลางนี้ เพื่อใช้ข้อมูลและ Workflow การบริหารชุดเดียวกัน",
       "features": [
+        "Backend Agent กลางสำหรับข้อมูลอสังหาริมทรัพย์",
+        "Frontend หลายเว็บไซต์ใช้ข้อมูลชุดเดียวกัน",
         "จัดการข้อมูลสินทรัพย์อสังหาริมทรัพย์",
         "จัดการประกาศขายและเช่า",
-        "จัดการรูปภาพอสังหาริมทรัพย์",
-        "จัดการข้อมูลประกาศและรายละเอียดทรัพย์สิน"
+        "จัดการรูปภาพอสังหาริมทรัพย์"
+      ],
+      "responsibilities": [
+        "พัฒนาและดูแล Backend Agent กลางสำหรับบริหารข้อมูลอสังหาริมทรัพย์",
+        "พัฒนา Frontend หลายเว็บไซต์ที่ดึงข้อมูลจากระบบกลาง",
+        "รองรับ Workflow ประกาศขายและเช่าแบบ Multi-site จาก Backend เดียว"
       ]
     }
   },
@@ -157,27 +243,45 @@
     "en": {
       "title": "WordPress Websites",
       "category": "Corporate Website & E-Commerce",
-      "summary": "A collection of WordPress corporate and e-commerce websites developed for business clients across different industries.",
-      "overview": "Developed WordPress corporate websites and e-commerce websites for business clients. The projects cover business information presentation, product catalogs, and online sales — including sites such as Fine Work Group, Buddy Office, Thanakorn Product, DGS, Rida Thailand, Van On Tour Putawan, and a local service business website.",
+      "summary": "WordPress corporate and e-commerce websites tailored to each business’s content and sales needs.",
+      "overview": "Developed WordPress corporate websites and e-commerce websites for business clients. The projects cover business information presentation, product catalogs and online sales across multiple industries.",
+      "problem": "Business clients needed professional websites to present company information and sell products online without building fully custom platforms for every case.",
+      "solution": "Used WordPress and WooCommerce to deliver corporate and e-commerce websites that can be customized per business while remaining practical to maintain.",
+      "concept": "Approach each site around the business goal first — company presentation, product catalog or online sales — then implement with WordPress and WooCommerce for flexible content and commerce workflows.",
+      "architecture": "Built on WordPress for content and site structure, with WooCommerce used where online product sales and catalog workflows are required.",
       "features": [
         "Corporate website development",
         "Business information presentation",
         "E-commerce and product catalog websites",
         "Online product sales support",
         "Multi-industry WordPress builds for business clients"
+      ],
+      "responsibilities": [
+        "Developed WordPress websites for corporate presentation",
+        "Implemented WooCommerce where e-commerce was required",
+        "Customized content and sales workflows to each business"
       ]
     },
     "th": {
       "title": "เว็บไซต์ WordPress",
       "category": "เว็บไซต์องค์กรและ E-Commerce",
-      "summary": "ชุดเว็บไซต์ WordPress สำหรับองค์กรและ E-Commerce ที่พัฒนาให้ลูกค้าธุรกิจหลายประเภท",
-      "overview": "พัฒนาเว็บไซต์ WordPress สำหรับองค์กรและเว็บไซต์ E-Commerce ให้กับลูกค้าธุรกิจ รองรับการนำเสนอข้อมูลธุรกิจ แคตตาล็อกสินค้า และการจำหน่ายสินค้าออนไลน์ รวมผลงานเช่น Fine Work Group, Buddy Office, Thanakorn Product, DGS, Rida Thailand, Van On Tour Putawan และเว็บไซต์ธุรกิจบริการท้องถิ่น",
+      "summary": "เว็บไซต์ WordPress สำหรับองค์กรและ E-Commerce ที่ออกแบบตามเป้าหมายของแต่ละธุรกิจ",
+      "overview": "พัฒนาเว็บไซต์ WordPress สำหรับองค์กรและเว็บไซต์ E-Commerce ให้กับลูกค้าธุรกิจ รองรับการนำเสนอข้อมูลธุรกิจ แคตตาล็อกสินค้า และการจำหน่ายสินค้าออนไลน์ในหลายกลุ่มธุรกิจ",
+      "problem": "ลูกค้าธุรกิจต้องการเว็บไซต์มืออาชีพสำหรับนำเสนอข้อมูลบริษัทและขายสินค้าออนไลน์ โดยไม่จำเป็นต้องสร้างระบบ Custom ทั้งหมดในทุกเคส",
+      "solution": "ใช้ WordPress และ WooCommerce เพื่อพัฒนาเว็บไซต์องค์กรและ E-Commerce ที่ปรับแต่งตามธุรกิจได้ และดูแลต่อได้จริง",
+      "concept": "เริ่มจากเป้าหมายของธุรกิจก่อน เช่น นำเสนอบริษัท แคตตาล็อกสินค้า หรือขายออนไลน์ แล้วจึงใช้ WordPress และ WooCommerce เพื่อรองรับการจัดการเนื้อหาและยอดขายอย่างยืดหยุ่น",
+      "architecture": "ใช้ WordPress เป็นโครงสร้างหลักของเว็บไซต์และเนื้อหา และใช้ WooCommerce ในกรณีที่ต้องการขายสินค้าออนไลน์หรือจัดการแคตตาล็อกสินค้า",
       "features": [
         "พัฒนาเว็บไซต์องค์กร",
         "จัดทำเว็บไซต์นำเสนอข้อมูลธุรกิจ",
         "พัฒนาเว็บไซต์ E-Commerce และแคตตาล็อกสินค้า",
         "รองรับการจำหน่ายสินค้าออนไลน์",
         "พัฒนาเว็บไซต์ WordPress ให้ลูกค้าธุรกิจหลายประเภท"
+      ],
+      "responsibilities": [
+        "พัฒนาเว็บไซต์ WordPress สำหรับนำเสนอองค์กร",
+        "ติดตั้งและปรับแต่ง WooCommerce ในงานที่ต้องขายออนไลน์",
+        "ปรับ Workflow เนื้อหาและการขายให้เหมาะกับแต่ละธุรกิจ"
       ]
     }
   },
@@ -195,23 +299,41 @@
     "en": {
       "title": "Order Management System",
       "category": "Business Management System",
-      "summary": "An internal order management system supporting operations, customer messaging, and shipment tracking.",
+      "summary": "An internal order management system integrated with LINE messaging and Thailand Post shipping.",
       "overview": "An internal Order Management System developed to support e-commerce business operations. The system helps manage orders and integrates with LINE Messaging API for customer communications and Thailand Post API for shipment creation and delivery tracking.",
+      "problem": "E-commerce operations needed a practical internal system to manage orders, communicate with customers and create shipments without scattered tools.",
+      "solution": "Built an internal order management system that connects order handling with LINE customer communication and Thailand Post shipment workflows.",
+      "concept": "Designed around real e-commerce operations: manage orders in one place, talk to customers through LINE, and create/track shipments through Thailand Post from the same business workflow.",
+      "architecture": "An internal business system focused on order operations, with API integrations to LINE Messaging API for customer communication and Thailand Post API for shipment creation and tracking.",
       "features": [
         "Internal order management for business operations",
         "LINE Messaging API integration for customer communications",
         "Thailand Post API integration for shipment creation and tracking"
+      ],
+      "responsibilities": [
+        "Developed the internal order management workflow",
+        "Integrated LINE Messaging API for customer communication",
+        "Integrated Thailand Post API for shipment creation and tracking"
       ]
     },
     "th": {
       "title": "ระบบจัดการคำสั่งซื้อ",
       "category": "ระบบบริหารจัดการธุรกิจ",
-      "summary": "ระบบจัดการคำสั่งซื้อภายในธุรกิจ พร้อมการสื่อสารกับลูกค้าและการติดตามการจัดส่ง",
+      "summary": "ระบบจัดการคำสั่งซื้อภายในธุรกิจ พร้อมเชื่อมต่อ LINE และการจัดส่งผ่านไปรษณีย์ไทย",
       "overview": "ระบบจัดการคำสั่งซื้อ (Order Management System) พัฒนาขึ้นเพื่อรองรับการดำเนินงานของธุรกิจ E-Commerce ช่วยจัดการคำสั่งซื้อ และเชื่อมต่อ LINE Messaging API เพื่อสื่อสารกับลูกค้า รวมถึง API ของไปรษณีย์ไทย สำหรับสร้างและติดตามสถานะการจัดส่งสินค้า",
+      "problem": "ธุรกิจ E-Commerce ต้องการระบบภายในที่ใช้งานได้จริงสำหรับจัดการออเดอร์ สื่อสารกับลูกค้า และสร้างรายการจัดส่ง โดยไม่ต้องกระจายงานไปหลายเครื่องมือ",
+      "solution": "พัฒนาระบบจัดการคำสั่งซื้อภายในที่เชื่อมการจัดการออเดอร์เข้ากับการสื่อสารผ่าน LINE และ Workflow การจัดส่งของไปรษณีย์ไทย",
+      "concept": "ออกแบบตามการทำงานจริงของธุรกิจค้าออนไลน์ จัดการออเดอร์ในที่เดียว สื่อสารกับลูกค้าผ่าน LINE และสร้าง/ติดตามพัสดุผ่านไปรษณีย์ไทยใน Workflow เดียวกัน",
+      "architecture": "เป็นระบบธุรกิจภายในที่โฟกัสงานจัดการคำสั่งซื้อ พร้อมเชื่อมต่อ LINE Messaging API สำหรับสื่อสารกับลูกค้า และ API ของไปรษณีย์ไทยสำหรับการสร้างและติดตามการจัดส่ง",
       "features": [
         "ระบบจัดการคำสั่งซื้อสำหรับใช้งานภายในธุรกิจ",
         "เชื่อมต่อ LINE Messaging API เพื่อจัดการการสื่อสารกับลูกค้า",
         "เชื่อมต่อ API ของไปรษณีย์ไทย เพื่อสร้างและติดตามสถานะการจัดส่งสินค้า"
+      ],
+      "responsibilities": [
+        "พัฒนา Workflow การจัดการคำสั่งซื้อภายในธุรกิจ",
+        "เชื่อมต่อ LINE Messaging API สำหรับสื่อสารกับลูกค้า",
+        "เชื่อมต่อ API ของไปรษณีย์ไทย สำหรับสร้างและติดตามการจัดส่ง"
       ]
     }
   }

@@ -358,77 +358,67 @@ Development
 > supplied CV. Add actual screenshots, public URLs, dates, and further
 > technical details only after verification.
 
-### 6.1 Tigerline Ferry / Sirilanta
+### 6.1 Tigerline Ferry
 
 **Category:** Ferry Booking & Management System
 
-**English**
+**Concept:** Designed around real ferry operations — manage sailing
+schedules, sell passenger tickets and complete online payments.
 
-A ferry booking and management system developed to support ferry
-operations. The system covers sailing schedule management, passenger
-ticket sales, and online payment integrations through 2C2P and Omise.
+**Architecture / Technology:** Laravel and MySQL for business logic and
+data, with API integrations to 2C2P and Omise for online payments.
 
-**Key Features** - Ferry sailing schedule management. - Passenger ticket
-sales management. - Online payment integration with 2C2P and Omise.
+**Technologies:** Laravel, API Integration, MySQL, 2C2P, Omise
 
-**ภาษาไทย**
+### 6.1.1 Sirilanta
 
-ระบบจองและบริหารจัดการการเดินเรือ
-พัฒนาขึ้นเพื่อรองรับกระบวนการดำเนินงานของธุรกิจเรือโดยสาร
-ครอบคลุมการจัดการตารางเดินเรือ การจำหน่ายตั๋วโดยสาร
-และการเชื่อมต่อระบบชำระเงินออนไลน์ผ่าน 2C2P และ Omise
+**Category:** Ferry Booking & Management System
 
-**ความสามารถหลัก** - จัดการตารางเดินเรือ - จัดการการจำหน่ายตั๋วโดยสาร -
-เชื่อมต่อระบบชำระเงินออนไลน์ผ่าน 2C2P และ Omise
+**Concept:** Separate internal operations from the customer booking
+experience. Admin systems handle schedules and tickets; the public
+frontend focuses on booking and payment.
 
-**Technologies:** Laravel, API Integration, MySQL, 2C2P, Omise\
-*Technology list includes technologies stated in the CV or directly
-associated with the described work; confirm the exact project stack
-before publication.*
+**Architecture / Technology:** Backend administration with Laravel,
+MySQL and payment APIs; public frontend for customer booking connected
+to backend services.
 
-### 6.2 Online Tutoring Platform
+**Technologies:** Laravel, API Integration, MySQL, 2C2P, Omise
+
+### 6.2 ClickClass Tutor --- Online Tutoring Platform
 
 **Category:** Education / E-Learning Platform
 
-**English**
+**Concept:** A learning operations platform for courses, lessons and
+students, with Cloudflare R2 used to store and serve learning files and
+media instead of relying only on local server storage.
 
-An online tutoring platform developed to support learning management,
-including course administration, lesson management, and student
-information management.
+**Architecture / Technology:** Separated backend API and frontend web
+application, plus Cloudflare R2 for object storage.
 
 **Key Features** - Course management. - Lesson management. - Student
-information management.
+information management. - File and media storage with Cloudflare R2. -
+Separated backend and frontend applications.
 
 **ภาษาไทย**
 
-ระบบแพลตฟอร์มการเรียนออนไลน์ พัฒนาขึ้นเพื่อรองรับการบริหารจัดการการเรียนการสอน
-ครอบคลุมการจัดการคอร์สเรียน บทเรียน และข้อมูลผู้เรียน
+**แนวคิด:** ระบบบริหารการเรียนการสอนในที่เดียว พร้อมใช้ Cloudflare R2
+จัดเก็บไฟล์และสื่อการเรียน
 
-**ความสามารถหลัก** - จัดการคอร์สเรียน - จัดการบทเรียน - จัดการข้อมูลผู้เรียน
+**สถาปัตยกรรม / เทคโนโลยี:** แยก Backend API กับ Frontend Web Application
+และใช้ Cloudflare R2 เป็น Object Storage
 
-**Technologies:** Confirm the exact project stack before publication.
+**Technologies:** Backend API, Frontend Web Application, Cloudflare R2
 
 ### 6.3 WordPress Websites
 
 **Category:** Corporate Website & E-Commerce
 
-**English**
+**Concept:** Start from the business goal — company presentation,
+product catalog or online sales — then implement with WordPress and
+WooCommerce for flexible content and commerce workflows.
 
-Developed WordPress corporate websites and e-commerce websites for
-business clients. The websites support business information presentation
-and online product sales.
-
-**Key Features** - Corporate website development. - Business information
-presentation. - E-commerce website development. - Online product sales
-support.
-
-**ภาษาไทย**
-
-พัฒนาเว็บไซต์ WordPress สำหรับองค์กรและเว็บไซต์ E-Commerce ให้กับลูกค้าธุรกิจ
-รองรับการนำเสนอข้อมูลธุรกิจและการจำหน่ายสินค้าออนไลน์
-
-**ความสามารถหลัก** - พัฒนาเว็บไซต์องค์กร - จัดทำเว็บไซต์นำเสนอข้อมูลธุรกิจ -
-พัฒนาเว็บไซต์ E-Commerce - รองรับการจำหน่ายสินค้าออนไลน์
+**Architecture / Technology:** WordPress for content and site structure;
+WooCommerce where online product sales are required.
 
 **Technologies:** WordPress, WooCommerce
 
@@ -436,28 +426,41 @@ support.
 
 **Category:** Real Estate Platform
 
-**English**
+**Concept:** Multi-site real estate platform. The backend acts as a
+shared agent for property assets, listings and media, while multiple
+websites consume that data for different customer-facing channels.
 
-Developed and maintained a real estate website and its property
-management system. The platform supports property information
-management, sale and rental listings, image management, and property
-data administration.
+**Architecture / Technology:** A central backend API/office agent
+manages property data once. Multiple frontend websites connect to this
+shared agent and reuse the same administration workflows.
 
-**Key Features** - Property asset information management. - Property
-sale and rental listings. - Property image management. - Real estate
-data administration.
+**Key Features** - Central backend agent for property data. - Multiple
+frontend websites sharing one data source. - Property asset information
+management. - Sale and rental listings. - Property image management.
 
 **ภาษาไทย**
 
-พัฒนาและดูแลเว็บไซต์อสังหาริมทรัพย์ พร้อมระบบจัดการข้อมูลสินทรัพย์
-รองรับการจัดการข้อมูลอสังหาริมทรัพย์ ประกาศขายและเช่า
-รวมถึงการจัดการรูปภาพและข้อมูลอสังหาริมทรัพย์
+**แนวคิด:** ออกแบบแบบ Multi-site โดยให้ Backend เป็น Agent กลางดูแล
+สินทรัพย์ ประกาศ และรูปภาพ แล้วให้หลายเว็บไซต์นำไปใช้งาน
 
-**ความสามารถหลัก** - จัดการข้อมูลสินทรัพย์อสังหาริมทรัพย์ - จัดการประกาศขายและเช่า -
-จัดการรูปภาพอสังหาริมทรัพย์ - จัดการข้อมูลประกาศและรายละเอียดทรัพย์สิน
+**สถาปัตยกรรม / เทคโนโลยี:** มี Backend API/ระบบสำนักงานเป็นศูนย์กลาง
+และ Frontend หลายเว็บไซต์เชื่อมต่อ Agent กลางเพื่อใช้ข้อมูลชุดเดียวกัน
 
-**Technologies:** Confirm the exact technologies and project URL before
-publication.
+**Technologies:** Backend API, Frontend Web Application, Multi-site
+Architecture
+
+### 6.5 Order Management System
+
+**Category:** Business Management System
+
+**Concept:** Designed around real e-commerce operations — manage orders
+in one place, communicate with customers through LINE, and
+create/track shipments through Thailand Post in the same workflow.
+
+**Architecture / Technology:** Internal order management system with
+LINE Messaging API and Thailand Post API integrations.
+
+**Technologies:** LINE Messaging API, Thailand Post API
 
 ------------------------------------------------------------------------
 
