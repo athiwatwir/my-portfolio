@@ -11,7 +11,7 @@ const { lang } = Astro.props;
 const groups = skills[lang];
 ---
 
-<section id="skills" class="section-space border-y border-border bg-surface/40">
+<section id="skills" class="section-space border-y border-border bg-surface">
   <div class="container-page">
     <div class="reveal">
       <SectionHeading
@@ -20,16 +20,19 @@ const groups = skills[lang];
       />
     </div>
 
-    <div class="mt-12 grid gap-6 md:grid-cols-2">
+    <div class="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
       {
-        groups.map((group) => (
-          <div class="reveal border-b border-border pb-6">
-            <h3 class="font-display text-lg font-semibold text-text">
+        groups.map((group, index) => (
+          <div
+            class="reveal surface p-5 md:p-6"
+            style={`transition-delay: ${index * 50}ms`}
+          >
+            <h3 class="font-display text-lg font-semibold text-primary">
               {group.category}
             </h3>
             <ul class="mt-4 flex flex-wrap gap-2">
               {group.items.map((item) => (
-                <li class="rounded-full border border-border bg-bg px-3 py-1.5 text-sm text-muted">
+                <li class="rounded-lg border border-border bg-surface px-3 py-1.5 text-sm font-medium text-muted">
                   {item}
                 </li>
               ))}

@@ -1,30 +1,36 @@
-# Project: Creative Developer Portfolio
+# Project Specification: Professional Developer Portfolio
 
 ## 1. Project Overview
 
-Build a modern, creative, premium-quality personal portfolio website for a Full-stack Developer.
+Build a professional personal portfolio website for a Full-stack Developer.
 
-The website will serve two purposes:
-- Professional portfolio for applying to Full-stack Developer positions.
-- Personal portfolio for attracting freelance clients and business opportunities.
+The website serves two main purposes:
 
-The website must support Thai and English languages.
+1. Professional portfolio for applying to Full-stack Developer positions.
+2. Business portfolio for attracting freelance clients and software development projects.
 
-Design direction: Creative Developer / Digital Studio / Modern Editorial.
+The website must support Thai and English.
 
-The website should look like a professional developer portfolio, not a generic resume template.
+Design direction:
+Modern Professional, Clean Tech, Minimal, Corporate and Trustworthy.
+
+The result must look like a real professional developer portfolio, not a generic resume template.
 
 ## 2. Technology Stack
+
+Use:
 
 - Astro (latest stable version)
 - TypeScript
 - Tailwind CSS v4
-- Lucide Icons
+- Lucide Astro
 - Astro Content Collections
-- CSS animations
+- Native CSS animations
 - Static Site Generation (SSG)
 
-Keep dependencies minimal.
+Keep the project lightweight.
+
+Avoid unnecessary dependencies.
 
 Do not use React, Vue or other frontend frameworks unless absolutely necessary.
 
@@ -32,255 +38,366 @@ No backend, database, authentication or admin dashboard.
 
 ## 3. Design System
 
-Visual direction:
-- Creative
+Design style:
+- Professional
+- Clean
 - Modern
 - Minimal
-- Premium
-- Editorial typography
-- Strong visual hierarchy
+- Corporate
+- Trustworthy
 
-Color palette:
-- Background: #101010
-- Surface: #1A1A1A
-- Primary: #C6FF4D
-- Text: #F5F5F5
-- Muted: #999999
+Light theme color palette:
+- Background: #FFFFFF
+- Surface: #F3F5F8
+- Primary: #172B4D
+- Accent: #2563EB
+- Success: #16A34A
+- Text: #1E293B
+- Muted: #64748B
+- Border: #E2E8F0
 
-Design requirements:
-- Large and expressive typography.
-- Clean layouts with generous whitespace.
-- Modern grid-based project cards.
-- Rounded corners used selectively.
-- Subtle borders and hover effects.
-- Alternating dark and light sections where appropriate.
-- Smooth transitions.
-- Fully responsive layouts.
+Typography:
+- Use a modern sans-serif font.
+- Support Thai and English.
+- Ensure Thai typography is readable.
+- Use consistent font weights and line heights.
 
-Avoid excessive gradients, excessive glassmorphism and unnecessary decorative effects.
+Layout:
+- Maximum content width around 1200px.
+- Consistent spacing system.
+- Responsive grid.
+- Clean cards.
+- Subtle shadows and borders.
+- Rounded corners.
+- Clear visual hierarchy.
 
-## 4. Website Structure
+Optional: Add a Dark Mode toggle.
 
-### Home Page
+Do not overuse animations, gradients or decorative effects.
 
-Create the following sections:
+## 4. Homepage Sections
 
-1. Hero
-   - Developer name
-   - Full-stack Developer title
-   - Short professional introduction
-   - Primary CTA: View Projects
-   - Secondary CTA: Contact Me
-   - Availability status for freelance opportunities
+### Header
 
-2. Selected Projects
-   - Display 4–6 featured projects.
-   - Use visually attractive project cards.
-   - Show project image, title, category and technologies.
-   - Include links to project details and live websites when available.
+- Personal logo or initials.
+- Navigation links.
+- Language switcher.
+- Optional theme toggle.
+- Contact button.
+- Responsive mobile menu.
 
-3. About Me
-   - Professional background.
-   - Development experience.
-   - Problem-solving approach.
-   - Experience developing real-world business applications.
+### Hero Section
 
-4. Technical Expertise
-   - Backend Development
-   - Frontend Development
-   - Database
-   - API Integration
-   - Server & Infrastructure
-   - DevOps & Deployment
+Display:
+- Professional introduction.
+- Full-stack Developer title.
+- Short description.
+- Primary CTA: View My Work.
+- Secondary CTA: Download Resume.
+- Freelance availability indicator.
+- Optional profile photo.
 
-5. Work Experience
-   - Company or project
-   - Position
-   - Responsibilities
-   - Technologies
+Suggested headline:
 
-6. Services
-   - Website Development
-   - Web Application Development
-   - Backend & API Development
-   - Business Management Systems
-   - Server Management & Deployment
+"Building Web Applications & Business Solutions."
 
-7. Contact
-   - Email
-   - GitHub
-   - LinkedIn
-   - Facebook
-   - LINE
-   - Download Resume
+Suggested description:
 
-### Project Detail Page
+"I develop scalable web applications, business systems and digital solutions from concept to production."
 
-Each project should have:
-- Project title
-- Overview
-- Problem and solution
-- Main features
-- Technologies used
-- Screenshots
-- Development responsibilities
-- Live website link (optional)
-- Related projects
+### Featured Projects
 
-## 5. Internationalization (i18n)
+Display 4–6 projects.
 
-Support two languages:
+Each card should include:
+- Project thumbnail.
+- Project name.
+- Project category.
+- Short description.
+- Technology tags.
+- View Details link.
+
+### About Me
+
+Explain:
+- Professional background.
+- Development experience.
+- Technical capabilities.
+- Understanding of business workflows.
+- Problem-solving approach.
+
+### Technical Skills
+
+Organize into categories:
+
+Backend:
+- PHP
+- Laravel
+
+Frontend:
+- JavaScript
+- Vue.js
+- Nuxt.js
+- HTML
+- CSS
+- Tailwind CSS
+
+Database:
+- MySQL
+
+CMS:
+- WordPress
+
+Infrastructure:
+- Linux
+- Cloudflare
+- Server Management
+- Deployment
+
+Other:
+- REST API
+- API Integration
+- Git
+- ERP / Business Systems
+
+Only display technologies supported by actual experience.
+
+### Experience
+
+Display:
+- Company or project.
+- Position.
+- Duration.
+- Responsibilities.
+- Technologies used.
+
+Use a clean timeline or structured list.
+
+### Services
+
+Display services for potential clients:
+
+- Website Development
+- Web Application Development
+- Backend & API Development
+- Business Management Systems
+- Database Design
+- Server Management & Deployment
+- WordPress Development
+
+### Contact
+
+Display:
+- Email
+- GitHub
+- LinkedIn
+- Facebook
+- LINE
+- Contact CTA
+
+Include a downloadable English and Thai Resume.
+
+## 5. Project Detail Pages
+
+Create a reusable project detail template.
+
+Each project page should include:
+
+- Project title.
+- Project category.
+- Overview.
+- Business problem.
+- Solution.
+- Main features.
+- Development responsibilities.
+- Technologies used.
+- Project screenshots.
+- Live website link.
+- Related projects.
+
+Do not invent project information.
+
+Use placeholders where details are missing.
+
+## 6. Internationalization
+
+Support:
 - English: /en/
 - Thai: /th/
 
 Requirements:
-- Language switcher in the navigation.
-- Preserve the current page when switching languages.
-- All UI text must support both languages.
-- Project descriptions must have Thai and English content.
-- Localized metadata and SEO.
-- Use shared components and data structures.
+- English as default language.
+- Root URL redirects to /en/.
+- Language switcher.
+- Preserve current page when switching languages.
+- Translate all navigation and UI labels.
+- Localize project descriptions.
+- Localized page titles and meta descriptions.
+- Set correct HTML lang attribute.
 
-Default language: English.
+Keep translations separate from UI components.
 
-Root URL / should redirect to /en/.
+Use shared components for both languages.
 
-## 6. Project Data Management
+## 7. Content Architecture
 
-Use Astro Content Collections for project information.
+Use Astro Content Collections for projects.
 
-Each project should have:
+Create a typed project schema.
+
+Project data should support:
 - slug
 - title
 - category
-- description
 - thumbnail
 - gallery
 - technologies
 - featured
-- liveUrl (optional)
-- githubUrl (optional)
-- content in Thai and English
+- liveUrl
+- githubUrl
+- descriptionEn
+- descriptionTh
 
-Keep project content separate from UI components.
+Each project must have localized content.
 
-Adding a new project should not require editing the main page layout.
+Adding a new project should not require changing the homepage component.
 
-## 7. Animation & Interaction
+Keep personal profile, skills and experience in separate data files.
 
-Implement subtle and professional animations:
-- Hero entrance animation.
-- Scroll reveal for sections.
-- Project card hover interactions.
-- Smooth scrolling.
-- Navigation transition.
-- Button hover effects.
-- Mobile navigation menu.
+## 8. Animation & Interaction
 
-Requirements:
-- Prefer CSS animations.
-- Avoid heavy animation libraries.
-- Respect prefers-reduced-motion.
-- Maintain good performance on mobile devices.
-
-## 8. SEO & Performance
+Use lightweight CSS animations.
 
 Implement:
-- Dynamic page titles.
-- Meta descriptions.
+- Smooth scrolling.
+- Subtle hover effects.
+- Project card transitions.
+- Navigation interactions.
+- Mobile menu.
+- Optional section reveal animations.
+
+Respect prefers-reduced-motion.
+
+Avoid heavy JavaScript animation libraries.
+
+## 9. SEO
+
+Implement:
+- Dynamic title.
+- Meta description.
+- Canonical URL.
 - Open Graph metadata.
-- Canonical URLs.
 - Sitemap.
 - robots.txt.
 - Favicon.
 - Semantic HTML.
-- Optimized images using WebP or AVIF.
-- Lazy loading for non-critical images.
+- Correct heading hierarchy.
+- Localized metadata.
+- hreflang links for Thai and English pages.
+
+## 10. Performance
+
+Requirements:
+- Static Site Generation.
+- Optimize images using WebP or AVIF.
+- Lazy-load below-the-fold images.
+- Avoid unnecessary client-side JavaScript.
+- Minimize dependencies.
+- Avoid layout shifts.
 - Responsive image dimensions.
-- Proper heading hierarchy.
 
-Target:
-- Excellent Lighthouse Performance.
-- Good SEO.
-- Good Accessibility.
-- Fast initial page load.
+Target excellent Lighthouse scores for Performance, Accessibility, Best Practices and SEO.
 
-## 9. Code Architecture
-
-Follow these rules:
-- Reusable components.
-- Keep components small and maintainable.
-- Separate content, configuration and UI.
-- Use TypeScript types.
-- Avoid duplicated code.
-- Avoid unnecessary JavaScript.
-- Use semantic HTML.
-- Use consistent naming conventions.
-- Keep global styles organized.
-- Do not hardcode project content inside components.
-
-## 10. Responsive Design
+## 11. Responsive Design
 
 Support:
-- Mobile: 360px and above.
-- Tablet: 768px and above.
-- Desktop: 1024px and above.
-- Large screens: 1440px and above.
+- Mobile: 360px+
+- Tablet: 768px+
+- Desktop: 1024px+
+- Large Desktop: 1440px+
 
-Mobile experience is important.
+Mobile must be fully functional.
 
-Ensure navigation, project cards, typography and spacing work properly on all screen sizes.
+Check navigation, typography, spacing and project cards on all screen sizes.
 
-## 11. Development Workflow
+## 12. Code Quality
 
-Before implementing:
+- Use reusable components.
+- Use TypeScript types.
+- Keep components small.
+- Avoid duplicated code.
+- Separate data from UI.
+- Follow consistent naming conventions.
+- Use semantic HTML.
+- Avoid unnecessary JavaScript.
+- Do not hardcode content inside reusable components.
+
+## 13. Content Guidelines
+
+The portfolio owner has experience in:
+
+- Full-stack Web Development.
+- Laravel and PHP.
+- Nuxt.js and Vue.js.
+- WordPress.
+- MySQL.
+- REST API Integration.
+- Linux Server Management.
+- Cloudflare.
+- Deployment and Infrastructure.
+- Business Management Systems.
+- ERP workflows.
+
+Highlight the ability to understand business requirements and develop complete applications from frontend to backend and production deployment.
+
+Do not invent:
+- Years of experience.
+- Employment history.
+- Client names.
+- Project statistics.
+- Achievements.
+- Certifications.
+- Performance metrics.
+
+Use clearly marked placeholders for missing information.
+
+## 14. Development Workflow
+
+Before coding:
+
 1. Inspect the existing project.
-2. Check installed Astro and Tailwind versions.
-3. Review the existing configuration.
-4. Create a clean project architecture.
-5. Establish design tokens and typography.
-6. Implement shared components.
-7. Build the homepage.
-8. Implement bilingual routing.
+2. Check installed dependencies and versions.
+3. Review Astro configuration.
+4. Propose the implementation architecture.
+5. Establish the design system.
+6. Build shared components.
+7. Implement homepage sections.
+8. Implement Thai and English routing.
 9. Implement project detail pages.
-10. Add SEO and performance optimization.
-11. Run production build and fix all errors.
+10. Add SEO and sitemap.
+11. Optimize images and performance.
+12. Run production build.
+13. Fix all errors and warnings.
 
 Do not overwrite existing configuration unnecessarily.
 
-## 12. Content Guidelines
+Work in logical stages.
 
-Use professional but natural language.
+After each stage, verify that the application builds successfully.
 
-The portfolio owner has experience with:
-- Laravel and PHP
-- Nuxt.js and Vue.js
-- WordPress
-- MySQL
-- REST API Integration
-- Linux Server Management
-- Cloudflare
-- Website Deployment
-- Business Management Systems
-- ERP and business workflows
+## 15. Final Deliverables
 
-Highlight the ability to develop complete business applications, understand business requirements, and manage systems from development to production.
+Deliver a complete production-ready portfolio website.
 
-Do not invent employment history, client names, project statistics, achievements or technical capabilities.
-
-Use clearly marked placeholders where actual information is missing.
-
-## 13. Final Deliverables
-
-The finished website should:
-- Look like a premium creative developer portfolio.
-- Have complete Thai and English versions.
+The final result must:
+- Have a professional appearance.
+- Support Thai and English.
+- Work on mobile, tablet and desktop.
 - Display projects attractively.
-- Work on mobile and desktop.
-- Be easy to maintain and extend.
-- Be deployable as a static website.
-- Have no unnecessary backend dependencies.
+- Include downloadable resumes.
+- Be SEO-friendly.
+- Load quickly.
+- Be easy to maintain.
+- Deploy as a static website.
 
-Start by presenting the proposed architecture and implementation plan, then proceed with development in logical stages.
-
-Prioritize design quality, usability, maintainability and performance.
+Prioritize design quality, usability, accessibility and maintainability.

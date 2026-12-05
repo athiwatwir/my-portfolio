@@ -18,6 +18,9 @@ export type LocalizedProject = {
   summary: string;
   overview: string;
   features: string[];
+  problem?: string;
+  solution?: string;
+  responsibilities?: string[];
 };
 
 export async function getProjects(): Promise<ProjectEntry[]> {
@@ -51,6 +54,9 @@ export function localizeProject(
     summary: localized.summary,
     overview: localized.overview,
     features: localized.features,
+    problem: localized.problem,
+    solution: localized.solution,
+    responsibilities: localized.responsibilities,
   };
 }
 

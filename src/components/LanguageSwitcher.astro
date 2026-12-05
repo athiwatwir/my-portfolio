@@ -14,15 +14,15 @@ const thUrl = getRelativeLocaleUrl('th', cleanPath || '/');
 ---
 
 <div
-  class="inline-flex items-center rounded-full border border-border bg-surface p-1 text-xs font-semibold"
+  class="inline-flex items-center rounded-xl border border-border bg-surface p-1 text-xs font-semibold"
   role="group"
   aria-label="Language"
 >
   <a
     href={enUrl}
     class:list={[
-      'rounded-full px-3 py-1.5 transition',
-      lang === 'en' ? 'bg-primary text-primary-ink' : 'text-muted hover:text-text',
+      'rounded-lg px-3 py-1.5 transition',
+      lang === 'en' ? 'bg-white text-primary shadow-sm' : 'text-muted hover:text-primary',
     ]}
     aria-current={lang === 'en' ? 'page' : undefined}
   >
@@ -31,8 +31,8 @@ const thUrl = getRelativeLocaleUrl('th', cleanPath || '/');
   <a
     href={thUrl}
     class:list={[
-      'rounded-full px-3 py-1.5 transition',
-      lang === 'th' ? 'bg-primary text-primary-ink' : 'text-muted hover:text-text',
+      'rounded-lg px-3 py-1.5 transition',
+      lang === 'th' ? 'bg-white text-primary shadow-sm' : 'text-muted hover:text-primary',
     ]}
     aria-current={lang === 'th' ? 'page' : undefined}
   >

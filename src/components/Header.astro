@@ -15,7 +15,7 @@ const { lang, path = '' } = Astro.props;
 const links = [
   { href: '#projects', label: t(lang, 'nav.projects') },
   { href: '#about', label: t(lang, 'nav.about') },
-  { href: '#expertise', label: t(lang, 'nav.expertise') },
+  { href: '#skills', label: t(lang, 'nav.skills') },
   { href: '#experience', label: t(lang, 'nav.experience') },
   { href: '#services', label: t(lang, 'nav.services') },
   { href: '#contact', label: t(lang, 'nav.contact') },
@@ -23,25 +23,28 @@ const links = [
 
 const homeUrl = getRelativeLocaleUrl(lang, '/');
 const isProjectPage = path.startsWith('/projects/');
+const initials = 'AW';
 ---
 
-<header
-  class="sticky top-0 z-50 border-b border-border/80 bg-bg/80 backdrop-blur-md"
->
-  <div class="container-page flex h-16 items-center justify-between gap-4 md:h-20">
-    <a
-      href={homeUrl}
-      class="font-display text-lg font-semibold tracking-tight text-text hover:text-primary md:text-xl"
-    >
-      {profile.brand}
+<header class="sticky top-0 z-50 border-b border-border bg-white/90 backdrop-blur-md">
+  <div class="container-page flex h-16 items-center justify-between gap-4 md:h-18">
+    <a href={homeUrl} class="flex items-center gap-3 text-primary hover:text-accent">
+      <span
+        class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-primary text-sm font-bold text-white"
+      >
+        {initials}
+      </span>
+      <span class="font-display text-base font-semibold tracking-tight md:text-lg">
+        {profile.brand}
+      </span>
     </a>
 
-    <nav class="hidden items-center gap-7 lg:flex" aria-label="Primary">
+    <nav class="hidden items-center gap-6 lg:flex" aria-label="Primary">
       {
         links.map((link) => (
           <a
             href={isProjectPage ? `${homeUrl}${link.href}` : link.href}
-            class="text-sm text-muted hover:text-text"
+            class="text-sm font-medium text-muted hover:text-primary"
           >
             {link.label}
           </a>
@@ -49,11 +52,17 @@ const isProjectPage = path.startsWith('/projects/');
       }
     </nav>
 
-    <div class="flex items-center gap-3">
+    <div class="flex items-center gap-2 sm:gap-3">
       <LanguageSwitcher lang={lang} path={path} />
+      <a
+        href={isProjectPage ? `${homeUrl}#contact` : '#contact'}
+        class="btn-primary hidden px-4 py-2.5 sm:inline-flex"
+      >
+        {t(lang, 'nav.contactCta')}
+      </a>
       <button
         type="button"
-        class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border text-text lg:hidden"
+        class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-border text-primary lg:hidden"
         data-menu-toggle
         aria-expanded="false"
         aria-controls="mobile-nav"
@@ -65,19 +74,26 @@ const isProjectPage = path.startsWith('/projects/');
     </div>
   </div>
 
-  <div id="mobile-nav" class="hidden border-t border-border bg-bg lg:hidden">
+  <div id="mobile-nav" class="hidden border-t border-border bg-white lg:hidden">
     <nav class="container-page flex flex-col gap-1 py-4" aria-label="Mobile">
       {
         links.map((link) => (
           <a
             href={isProjectPage ? `${homeUrl}${link.href}` : link.href}
-            class="rounded-lg px-3 py-3 text-sm text-muted hover:bg-surface hover:text-text"
+            class="rounded-xl px-3 py-3 text-sm font-medium text-muted hover:bg-surface hover:text-primary"
             data-menu-link
           >
             {link.label}
           </a>
         ))
       }
+      <a
+        href={isProjectPage ? `${homeUrl}#contact` : '#contact'}
+        class="btn-primary mt-2"
+        data-menu-link
+      >
+        {t(lang, 'nav.contactCta')}
+      </a>
     </nav>
   </div>
 </header>
@@ -95,14 +111,7 @@ const isProjectPage = path.startsWith('/projects/');
     openIcon.classList.toggle('hidden', open);
     closeIcon.classList.toggle('hidden', !open);
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute(
-      'aria-label',
-      open ? toggle.getAttribute('data-close-label') || 'Close' : toggle.getAttribute('data-open-label') || 'Menu',
-    );
   }
-
-  toggle?.setAttribute('data-open-label', toggle.getAttribute('aria-label') || 'Menu');
-  toggle?.setAttribute('data-close-label', 'Close');
 
   toggle?.addEventListener('click', () => {
     const isOpen = toggle.getAttribute('aria-expanded') === 'true';

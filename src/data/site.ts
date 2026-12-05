@@ -33,15 +33,27 @@ export const seo = {
 
 export const hero = {
   en: {
-    headline: 'Building Web Applications and Business Solutions.',
+    headline: 'Building Web Applications & Business Solutions.',
     summary:
-      'I build practical web applications and business systems, combining software development experience with an understanding of business processes.',
+      'I develop scalable web applications, business systems and digital solutions from concept to production.',
   },
   th: {
-    headline: 'พัฒนาเว็บแอปพลิเคชันและระบบธุรกิจ จากความต้องการสู่การใช้งานจริง',
+    headline: 'พัฒนาเว็บแอปพลิเคชันและโซลูชันธุรกิจ',
     summary:
-      'พัฒนาเว็บแอปพลิเคชันและระบบบริหารจัดการธุรกิจ โดยผสานความรู้ด้าน Software Development เข้ากับความเข้าใจกระบวนการทำงานของธุรกิจจริง',
+      'พัฒนาเว็บแอปพลิเคชัน ระบบธุรกิจ และโซลูชันดิจิทัล ตั้งแต่แนวคิดไปจนถึงการนำไปใช้งานจริง',
   },
+} as const;
+
+export const socialLinks = [
+  { id: 'github', label: 'GitHub', url: null },
+  { id: 'linkedin', label: 'LinkedIn', url: null },
+  { id: 'facebook', label: 'Facebook', url: null },
+  { id: 'line', label: 'LINE', url: null },
+] as const;
+
+export const resumes = {
+  en: null as string | null,
+  th: null as string | null,
 } as const;
 
 export const about = {
@@ -133,92 +145,34 @@ export const skills = {
     { category: 'Backend', items: ['PHP', 'Laravel'] },
     {
       category: 'Frontend',
-      items: ['JavaScript', 'Vue.js', 'Nuxt.js', 'HTML5', 'CSS3', 'Tailwind CSS'],
+      items: ['JavaScript', 'Vue.js', 'Nuxt.js', 'HTML', 'CSS', 'Tailwind CSS'],
     },
-    { category: 'Database', items: ['MySQL', 'MariaDB'] },
-    { category: 'CMS & E-commerce', items: ['WordPress', 'WooCommerce'] },
+    { category: 'Database', items: ['MySQL'] },
+    { category: 'CMS', items: ['WordPress'] },
     {
-      category: 'API & Integration',
-      items: ['REST API', 'API Integration', 'LINE Messaging API'],
-    },
-    {
-      category: 'Server & Infrastructure',
-      items: ['Linux', 'Server Management', 'Cloudflare', 'DNS'],
+      category: 'Infrastructure',
+      items: ['Linux', 'Cloudflare', 'Server Management', 'Deployment'],
     },
     {
-      category: 'Development Tools',
-      items: ['Git', 'GitHub', 'Node.js', 'PM2', 'AI-Assisted Development'],
-    },
-    {
-      category: 'Testing',
-      items: [
-        'Test Case Design',
-        'Functional Testing',
-        'UAT',
-        'Selenium WebDriver',
-        'Test Automation',
-      ],
-    },
-    {
-      category: 'Digital Marketing',
-      items: ['Facebook Ads', 'Meta Ads', 'TikTok Ads', 'LINE Official Account'],
-    },
-    {
-      category: 'Analytics & SEO',
-      items: [
-        'Google Analytics 4',
-        'Google Search Console',
-        'Google Tag Manager',
-        'SEO',
-        'Technical SEO',
-        'Google Business Profile',
-      ],
+      category: 'Other',
+      items: ['REST API', 'API Integration', 'Git', 'ERP / Business Systems'],
     },
   ],
   th: [
     { category: 'Backend', items: ['PHP', 'Laravel'] },
     {
       category: 'Frontend',
-      items: ['JavaScript', 'Vue.js', 'Nuxt.js', 'HTML5', 'CSS3', 'Tailwind CSS'],
+      items: ['JavaScript', 'Vue.js', 'Nuxt.js', 'HTML', 'CSS', 'Tailwind CSS'],
     },
-    { category: 'Database', items: ['MySQL', 'MariaDB'] },
-    { category: 'CMS & E-Commerce', items: ['WordPress', 'WooCommerce'] },
+    { category: 'Database', items: ['MySQL'] },
+    { category: 'CMS', items: ['WordPress'] },
     {
-      category: 'API & Integration',
-      items: ['REST API', 'API Integration', 'LINE Messaging API'],
-    },
-    {
-      category: 'Server & Infrastructure',
-      items: ['Linux', 'Server Management', 'Cloudflare', 'DNS'],
+      category: 'Infrastructure',
+      items: ['Linux', 'Cloudflare', 'Server Management', 'Deployment'],
     },
     {
-      category: 'Development Tools',
-      items: ['Git', 'GitHub', 'Node.js', 'PM2', 'AI-Assisted Development'],
-    },
-    {
-      category: 'Software Testing',
-      items: [
-        'Test Case Design',
-        'Functional Testing',
-        'UAT',
-        'Selenium WebDriver',
-        'Test Automation',
-      ],
-    },
-    {
-      category: 'Digital Marketing',
-      items: ['Facebook Ads', 'Meta Ads', 'TikTok Ads', 'LINE Official Account'],
-    },
-    {
-      category: 'Analytics & SEO',
-      items: [
-        'Google Analytics 4',
-        'Google Search Console',
-        'Google Tag Manager',
-        'SEO',
-        'Technical SEO',
-        'Google Business Profile',
-      ],
+      category: 'อื่นๆ',
+      items: ['REST API', 'API Integration', 'Git', 'ERP / Business Systems'],
     },
   ],
 } as const;
@@ -389,66 +343,76 @@ export const education = {
 export const services = {
   en: [
     {
+      title: 'Website Development',
+      description:
+        'Professional websites for business presentation, marketing and online presence.',
+    },
+    {
       title: 'Web Application Development',
       description:
-        'Development of full-stack web applications tailored to business requirements.',
+        'Full-stack web applications tailored to business requirements and workflows.',
     },
     {
       title: 'Backend & API Development',
       description:
-        'Backend services, RESTful APIs, database design, and third-party integrations.',
+        'Backend services, RESTful APIs, application logic and third-party integrations.',
     },
     {
       title: 'Business Management Systems',
       description:
-        'Custom systems that support business operations, workflows, order management, and administrative processes.',
+        'Custom systems that support operations, workflows, order management and administration.',
     },
     {
-      title: 'Booking & E-Commerce Development',
+      title: 'Database Design',
       description:
-        'Booking platforms, e-commerce websites, and integrations for online business operations.',
+        'Database structure planning and implementation to support reliable business applications.',
+    },
+    {
+      title: 'Server Management & Deployment',
+      description:
+        'Linux server management, Cloudflare configuration and application deployment.',
     },
     {
       title: 'WordPress Development',
       description:
         'Corporate websites and e-commerce websites using WordPress and WooCommerce.',
     },
-    {
-      title: 'Server & Deployment Support',
-      description:
-        'Linux server management, DNS and Cloudflare configuration, and application deployment.',
-    },
   ],
   th: [
     {
+      title: 'พัฒนาเว็บไซต์',
+      description:
+        'พัฒนาเว็บไซต์สำหรับนำเสนอธุรกิจ การตลาด และการสื่อสารออนไลน์',
+    },
+    {
       title: 'พัฒนา Web Application',
       description:
-        'พัฒนาเว็บแอปพลิเคชันแบบ Full-stack ให้เหมาะสมกับความต้องการและกระบวนการทำงานของธุรกิจ',
+        'พัฒนาเว็บแอปพลิเคชันแบบ Full-stack ให้เหมาะกับความต้องการและกระบวนการทำงานของธุรกิจ',
     },
     {
       title: 'พัฒนา Backend และ API',
       description:
-        'พัฒนาระบบ Backend, RESTful API ออกแบบฐานข้อมูล และเชื่อมต่อบริการจากผู้ให้บริการภายนอก',
+        'พัฒนาระบบ Backend, RESTful API ตรรกะการทำงานของระบบ และการเชื่อมต่อบริการภายนอก',
     },
     {
       title: 'พัฒนาระบบบริหารจัดการธุรกิจ',
       description:
-        'พัฒนาระบบสนับสนุนการดำเนินธุรกิจ เช่น ระบบจัดการคำสั่งซื้อ Workflow และระบบงานหลังบ้าน',
+        'พัฒนาระบบสนับสนุนการดำเนินงาน Workflow การจัดการคำสั่งซื้อ และงานหลังบ้าน',
     },
     {
-      title: 'พัฒนาระบบจองและ E-Commerce',
+      title: 'ออกแบบฐานข้อมูล',
       description:
-        'พัฒนาแพลตฟอร์มจองบริการ เว็บไซต์ขายสินค้าออนไลน์ และระบบเชื่อมต่อที่เกี่ยวข้อง',
+        'วางแผนและออกแบบโครงสร้างฐานข้อมูลเพื่อรองรับระบบธุรกิจอย่างมีประสิทธิภาพ',
+    },
+    {
+      title: 'ดูแล Server และ Deployment',
+      description:
+        'จัดการ Linux Server ตั้งค่า Cloudflare และนำแอปพลิเคชันขึ้นใช้งาน',
     },
     {
       title: 'พัฒนาเว็บไซต์ WordPress',
       description:
         'พัฒนาเว็บไซต์องค์กรและเว็บไซต์ E-Commerce ด้วย WordPress และ WooCommerce',
-    },
-    {
-      title: 'ดูแล Server และ Deployment',
-      description:
-        'จัดการ Linux Server ตั้งค่า DNS และ Cloudflare รวมถึงการนำแอปพลิเคชันขึ้นใช้งาน',
     },
   ],
 } as const;

@@ -22,10 +22,10 @@ const { lang, projects } = Astro.props;
       />
     </div>
 
-    <div class="mt-12 grid gap-6 md:grid-cols-2">
+    <div class="mt-10 grid gap-6 md:grid-cols-2">
       {
         projects.map((project, index) => (
-          <div class="reveal" style={`transition-delay: ${index * 80}ms`}>
+          <div class="reveal" style={`transition-delay: ${index * 70}ms`}>
             <ProjectCard lang={lang} project={project} />
           </div>
         ))

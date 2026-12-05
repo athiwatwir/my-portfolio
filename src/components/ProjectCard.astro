@@ -13,7 +13,7 @@ const { lang, project } = Astro.props;
 const href = getRelativeLocaleUrl(lang, `projects/${project.slug}`);
 ---
 
-<article class="group surface overflow-hidden rounded-2xl transition duration-500 hover:-translate-y-1 hover:border-border-strong">
+<article class="group surface overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-accent/30">
   <a href={href} class="block">
     <div class="relative aspect-[16/10] overflow-hidden bg-surface-2">
       <img
@@ -21,38 +21,34 @@ const href = getRelativeLocaleUrl(lang, `projects/${project.slug}`);
         alt={project.title}
         loading="lazy"
         decoding="async"
-        class="h-full w-full object-cover object-top transition duration-700 group-hover:scale-[1.03]"
+        class="h-full w-full object-cover object-top transition duration-500 group-hover:scale-[1.02]"
       />
-      <div
-        class="absolute inset-0 bg-gradient-to-t from-bg/70 via-transparent to-transparent opacity-80"
-      >
-      </div>
     </div>
 
     <div class="space-y-4 p-5 md:p-6">
       <div class="flex items-start justify-between gap-4">
         <div>
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
+          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent">
             {project.category}
           </p>
-          <h3 class="mt-2 font-display text-xl font-semibold text-text md:text-2xl">
+          <h3 class="mt-2 font-display text-xl font-semibold text-primary md:text-2xl">
             {project.title}
           </h3>
         </div>
         <span
-          class="mt-1 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-border text-muted transition group-hover:border-primary group-hover:text-primary"
+          class="mt-1 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-border text-muted transition group-hover:border-accent group-hover:text-accent"
         >
           <ArrowUpRight class="h-4 w-4" />
         </span>
       </div>
 
-      <p class="text-sm leading-relaxed text-muted md:text-base">{project.summary}</p>
+      <p class="text-sm leading-relaxed text-muted md:text-[0.95rem]">{project.summary}</p>
 
       {
         project.technologies.length > 0 && (
           <ul class="flex flex-wrap gap-2">
             {project.technologies.map((tech) => (
-              <li class="rounded-full border border-border px-3 py-1 text-xs text-muted">
+              <li class="rounded-lg border border-border bg-surface px-2.5 py-1 text-xs font-medium text-muted">
                 {tech}
               </li>
             ))}
@@ -60,9 +56,9 @@ const href = getRelativeLocaleUrl(lang, `projects/${project.slug}`);
         )
       }
 
-      <span class="inline-flex items-center gap-2 text-sm font-semibold text-text">
+      <span class="inline-flex items-center gap-2 text-sm font-semibold text-accent">
         {t(lang, 'projects.view')}
-        <ArrowUpRight class="h-4 w-4 text-primary" />
+        <ArrowUpRight class="h-4 w-4" />
       </span>
     </div>
   </a>

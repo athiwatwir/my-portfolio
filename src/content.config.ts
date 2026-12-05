@@ -8,6 +8,9 @@ const localizedText = z.object({
   summary: z.string(),
   overview: z.string(),
   features: z.array(z.string()),
+  problem: z.string().optional(),
+  solution: z.string().optional(),
+  responsibilities: z.array(z.string()).optional(),
 });
 
 const projects = defineCollection({
