@@ -1,0 +1,36 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import { t, type Lang } from '../i18n/ui';
+import { about, education } from '../data/site';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const paragraphs = about[lang].split('\n\n');
+const edu = education[lang];
+---
+
+<section id="about" class="section-space border-y border-border bg-surface/40">
+  <div class="container-page grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
+    <div class="reveal">
+      <SectionHeading
+        eyebrow={t(lang, 'about.eyebrow')}
+        title={t(lang, 'about.title')}
+      />
+      <div class="mt-8 space-y-5 text-base leading-relaxed text-muted md:text-lg">
+        {paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+    </div>
+
+    <aside class="reveal surface rounded-2xl p-6 md:p-8">
+      <p class="eyebrow">{lang === 'th' ? 'การศึกษา' : 'Education'}</p>
+      <h3 class="mt-4 font-display text-2xl font-semibold text-text">
+        {edu.degree}
+      </h3>
+      <p class="mt-3 text-muted">{edu.school}</p>
+      <p class="mt-2 text-sm text-muted">{edu.period}</p>
+    </aside>
+  </div>
+</section>

@@ -1,0 +1,76 @@
+---
+import { Mail, MapPin, Phone } from 'lucide-astro';
+import SectionHeading from './SectionHeading.astro';
+import { t, type Lang } from '../i18n/ui';
+import { contact, profile } from '../data/site';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const content = contact[lang];
+---
+
+<section id="contact" class="section-space">
+  <div class="container-page">
+    <div class="reveal surface overflow-hidden rounded-3xl">
+      <div class="grid lg:grid-cols-[1.2fr_0.8fr]">
+        <div class="p-8 md:p-12">
+          <SectionHeading
+            eyebrow={t(lang, 'contact.eyebrow')}
+            title={content.title}
+            subtitle={content.summary}
+          />
+
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href={`mailto:${profile.email}`} class="btn-primary">
+              {t(lang, 'contact.cta.primary')}
+            </a>
+            <a href={`mailto:${profile.email}?subject=Project%20Discussion`} class="btn-secondary">
+              {t(lang, 'contact.cta.secondary')}
+            </a>
+          </div>
+        </div>
+
+        <div class="border-t border-border bg-bg/50 p-8 md:border-l md:border-t-0 md:p-12">
+          <ul class="space-y-6">
+            <li>
+              <p class="text-xs font-semibold uppercase tracking-[0.18em] text-muted">
+                {t(lang, 'contact.email')}
+              </p>
+              <a
+                href={`mailto:${profile.email}`}
+                class="mt-2 inline-flex items-center gap-2 text-lg text-text hover:text-primary"
+              >
+                <Mail class="h-4 w-4 text-primary" />
+                {profile.email}
+              </a>
+            </li>
+            <li>
+              <p class="text-xs font-semibold uppercase tracking-[0.18em] text-muted">
+                {t(lang, 'contact.phone')}
+              </p>
+              <a
+                href={`tel:${profile.phone.replace(/-/g, '')}`}
+                class="mt-2 inline-flex items-center gap-2 text-lg text-text hover:text-primary"
+              >
+                <Phone class="h-4 w-4 text-primary" />
+                {profile.phone}
+              </a>
+            </li>
+            <li>
+              <p class="text-xs font-semibold uppercase tracking-[0.18em] text-muted">
+                {t(lang, 'contact.location')}
+              </p>
+              <p class="mt-2 inline-flex items-start gap-2 text-lg text-text">
+                <MapPin class="mt-1 h-4 w-4 shrink-0 text-primary" />
+                {profile.location[lang]}
+              </p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,147 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { ArrowLeft, ArrowUpRight, ExternalLink } from 'lucide-astro';
+import ProjectCard from './ProjectCard.astro';
+import { t, type Lang } from '../i18n/ui';
+import type { LocalizedProject } from '../lib/projects';
+
+interface Props {
+  lang: Lang;
+  project: LocalizedProject;
+  related: LocalizedProject[];
+}
+
+const { lang, project, related } = Astro.props;
+---
+
+<article class="section-space">
+  <div class="container-page">
+    <a
+      href={`${getRelativeLocaleUrl(lang, '/')}#projects`}
+      class="inline-flex items-center gap-2 text-sm text-muted hover:text-primary"
+    >
+      <ArrowLeft class="h-4 w-4" />
+      {t(lang, 'project.back')}
+    </a>
+
+    <header class="mt-8 max-w-4xl">
+      <p class="eyebrow">{project.category}</p>
+      <h1 class="mt-4 font-display text-4xl font-semibold tracking-tight text-text md:text-6xl">
+        {project.title}
+      </h1>
+      <p class="mt-6 max-w-3xl text-lg leading-relaxed text-muted md:text-xl">
+        {project.summary}
+      </p>
+
+      {
+        project.liveUrl && (
+          <a
+            href={project.liveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary mt-8"
+          >
+            {t(lang, 'project.live')}
+            <ExternalLink class="h-4 w-4" />
+          </a>
+        )
+      }
+    </header>
+
+    <div class="mt-12 overflow-hidden rounded-2xl border border-border bg-surface">
+      <img
+        src={project.thumbnail}
+        alt={project.title}
+        class="w-full object-cover object-top"
+        loading="eager"
+        decoding="async"
+      />
+    </div>
+
+    <div class="mt-16 grid gap-12 lg:grid-cols-[1.2fr_0.8fr]">
+      <div class="space-y-12">
+        <section>
+          <h2 class="font-display text-2xl font-semibold text-text md:text-3xl">
+            {t(lang, 'project.overview')}
+          </h2>
+          <p class="mt-4 text-base leading-relaxed text-muted md:text-lg">
+            {project.overview}
+          </p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-2xl font-semibold text-text md:text-3xl">
+            {t(lang, 'project.features')}
+          </h2>
+          <ul class="mt-6 space-y-3">
+            {
+              project.features.map((feature) => (
+                <li class="flex gap-3 text-base text-muted">
+                  <ArrowUpRight class="mt-1 h-4 w-4 shrink-0 text-primary" />
+                  <span>{feature}</span>
+                </li>
+              ))
+            }
+          </ul>
+        </section>
+      </div>
+
+      <aside class="surface h-fit rounded-2xl p-6 md:p-8">
+        <h2 class="font-display text-xl font-semibold text-text">
+          {t(lang, 'project.technologies')}
+        </h2>
+        {
+          project.technologies.length > 0 ? (
+            <ul class="mt-5 flex flex-wrap gap-2">
+              {project.technologies.map((tech) => (
+                <li class="rounded-full border border-border px-3 py-1.5 text-sm text-muted">
+                  {tech}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="mt-5 text-sm text-muted">—</p>
+          )
+        }
+      </aside>
+    </div>
+
+    {
+      project.gallery.length > 0 && (
+        <section class="mt-16">
+          <h2 class="font-display text-2xl font-semibold text-text md:text-3xl">
+            {t(lang, 'project.gallery')}
+          </h2>
+          <div class="mt-8 grid gap-6 md:grid-cols-2">
+            {project.gallery.map((image) => (
+              <figure class="overflow-hidden rounded-2xl border border-border bg-surface">
+                <img
+                  src={image}
+                  alt={`${project.title} screenshot`}
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full object-cover object-top"
+                />
+              </figure>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    {
+      related.length > 0 && (
+        <section class="mt-20">
+          <h2 class="font-display text-2xl font-semibold text-text md:text-3xl">
+            {t(lang, 'project.related')}
+          </h2>
+          <div class="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+            {related.map((item) => (
+              <ProjectCard lang={lang} project={item} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+  </div>
+</article>

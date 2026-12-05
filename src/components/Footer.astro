@@ -1,0 +1,31 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { t, type Lang } from '../i18n/ui';
+import { profile } from '../data/site';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const year = new Date().getFullYear();
+---
+
+<footer class="border-t border-border py-10">
+  <div
+    class="container-page flex flex-col gap-4 md:flex-row md:items-center md:justify-between"
+  >
+    <div>
+      <a
+        href={getRelativeLocaleUrl(lang, '/')}
+        class="font-display text-lg font-semibold text-text hover:text-primary"
+      >
+        {profile.brand}
+      </a>
+      <p class="mt-2 text-sm text-muted">{profile.title[lang]}</p>
+    </div>
+    <p class="text-sm text-muted">
+      © {year} {profile.name[lang]}. {t(lang, 'footer.rights')}
+    </p>
+  </div>
+</footer>

@@ -1,0 +1,42 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ProjectDetail from '../../../components/ProjectDetail.astro';
+import { seo } from '../../../data/site';
+import {
+  getLocalizedProjects,
+  getProjectBySlug,
+  getProjects,
+  getRelatedProjects,
+  localizeProject,
+} from '../../../lib/projects';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return projects.map((project) => ({
+    params: { slug: project.data.slug },
+  }));
+}
+
+const lang = 'th' as const;
+const { slug } = Astro.params;
+const entry = await getProjectBySlug(slug!);
+
+if (!entry) {
+  return Astro.redirect(getRelativeLocaleUrl(lang, '/'));
+}
+
+const project = localizeProject(entry, lang);
+const allProjects = await getLocalizedProjects(lang);
+const related = getRelatedProjects(allProjects, project.slug);
+const path = `/projects/${project.slug}`;
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${project.title} | ${seo[lang].title}`}
+  description={project.summary}
+  path={path}
+>
+  <ProjectDetail lang={lang} project={project} related={related} />
+</BaseLayout>

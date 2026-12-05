@@ -1,0 +1,28 @@
+---
+import Hero from './Hero.astro';
+import Projects from './Projects.astro';
+import About from './About.astro';
+import Expertise from './Expertise.astro';
+import Skills from './Skills.astro';
+import Experience from './Experience.astro';
+import Services from './Services.astro';
+import Contact from './Contact.astro';
+import type { Lang } from '../i18n/ui';
+import { getLocalizedProjects } from '../lib/projects';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const projects = await getLocalizedProjects(lang);
+---
+
+<Hero lang={lang} />
+<Projects lang={lang} projects={projects} />
+<About lang={lang} />
+<Expertise lang={lang} />
+<Skills lang={lang} />
+<Experience lang={lang} />
+<Services lang={lang} />
+<Contact lang={lang} />

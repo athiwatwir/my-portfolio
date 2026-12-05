@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #101010;
+  --color-surface: #1a1a1a;
+  --color-surface-2: #222222;
+  --color-primary: #c6ff4d;
+  --color-primary-ink: #101010;
+  --color-text: #f5f5f5;
+  --color-muted: #999999;
+  --color-border: #2a2a2a;
+  --color-border-strong: #3a3a3a;
+
+  --font-display: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  --font-sans: "Figtree", "Segoe UI", sans-serif;
+  --font-thai: "Noto Sans Thai", "Figtree", "Segoe UI", sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html[lang='th'] {
+    --font-display: "Noto Sans Thai", "Bricolage Grotesque", "Segoe UI", sans-serif;
+    --font-sans: "Noto Sans Thai", "Figtree", "Segoe UI", sans-serif;
+  }
+
+  html[lang='th'] body {
+    font-feature-settings: 'locl' 1;
+    letter-spacing: 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    @apply bg-bg text-text font-sans antialiased;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 10% -10%, rgba(198, 255, 77, 0.08), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 0%, rgba(255, 255, 255, 0.04), transparent);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-primary) 35%, transparent);
+    color: var(--color-text);
+  }
+
+  a {
+    @apply transition-colors duration-300;
+  }
+
+  img {
+    @apply max-w-full h-auto;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 md:px-8;
+  }
+
+  .section-space {
+    @apply py-20 md:py-28;
+  }
+
+  .eyebrow {
+    @apply font-sans text-xs font-semibold uppercase tracking-[0.22em] text-primary;
+  }
+
+  .section-title {
+    @apply mt-4 font-display text-3xl font-semibold tracking-tight text-text md:text-5xl;
+  }
+
+  .section-subtitle {
+    @apply mt-4 max-w-2xl text-base leading-relaxed text-muted md:text-lg;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold tracking-wide text-primary-ink transition duration-300 hover:-translate-y-0.5 hover:brightness-105;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-border-strong bg-transparent px-6 py-3 text-sm font-semibold tracking-wide text-text transition duration-300 hover:border-primary hover:text-primary;
+  }
+
+  .surface {
+    @apply border border-border bg-surface;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+      opacity 700ms var(--ease-out-expo),
+      transform 700ms var(--ease-out-expo);
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .hero-animate > * {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: hero-rise 900ms var(--ease-out-expo) forwards;
+  }
+
+  .hero-animate > *:nth-child(1) {
+    animation-delay: 80ms;
+  }
+  .hero-animate > *:nth-child(2) {
+    animation-delay: 180ms;
+  }
+  .hero-animate > *:nth-child(3) {
+    animation-delay: 280ms;
+  }
+  .hero-animate > *:nth-child(4) {
+    animation-delay: 380ms;
+  }
+  .hero-animate > *:nth-child(5) {
+    animation-delay: 480ms;
+  }
+}
+
+@keyframes hero-rise {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

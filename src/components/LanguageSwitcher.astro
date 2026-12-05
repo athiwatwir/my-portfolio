@@ -1,0 +1,41 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import type { Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  path?: string;
+}
+
+const { lang, path = '' } = Astro.props;
+const cleanPath = path.replace(/^\/+/, '');
+const enUrl = getRelativeLocaleUrl('en', cleanPath || '/');
+const thUrl = getRelativeLocaleUrl('th', cleanPath || '/');
+---
+
+<div
+  class="inline-flex items-center rounded-full border border-border bg-surface p-1 text-xs font-semibold"
+  role="group"
+  aria-label="Language"
+>
+  <a
+    href={enUrl}
+    class:list={[
+      'rounded-full px-3 py-1.5 transition',
+      lang === 'en' ? 'bg-primary text-primary-ink' : 'text-muted hover:text-text',
+    ]}
+    aria-current={lang === 'en' ? 'page' : undefined}
+  >
+    EN
+  </a>
+  <a
+    href={thUrl}
+    class:list={[
+      'rounded-full px-3 py-1.5 transition',
+      lang === 'th' ? 'bg-primary text-primary-ink' : 'text-muted hover:text-text',
+    ]}
+    aria-current={lang === 'th' ? 'page' : undefined}
+  >
+    TH
+  </a>
+</div>

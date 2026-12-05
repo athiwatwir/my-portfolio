@@ -1,0 +1,54 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import { t, type Lang } from '../i18n/ui';
+import { experience } from '../data/site';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const items = experience[lang];
+---
+
+<section id="experience" class="section-space">
+  <div class="container-page">
+    <div class="reveal">
+      <SectionHeading
+        eyebrow={t(lang, 'experience.eyebrow')}
+        title={t(lang, 'experience.title')}
+      />
+    </div>
+
+    <div class="mt-12 space-y-8">
+      {
+        items.map((item) => (
+          <article class="reveal surface rounded-2xl p-6 md:p-8">
+            <div class="flex flex-col gap-2 border-b border-border pb-5 md:flex-row md:items-end md:justify-between">
+              <h3 class="font-display text-2xl font-semibold text-text">
+                {item.company}
+              </h3>
+              <p class="text-sm font-medium text-primary">{item.period}</p>
+            </div>
+
+            <div class="mt-6 space-y-8">
+              {item.roles.map((role) => (
+                <div>
+                  <h4 class="text-lg font-semibold text-text">{role.title}</h4>
+                  <ul class="mt-4 space-y-3">
+                    {role.bullets.map((bullet) => (
+                      <li class="flex gap-3 text-sm leading-relaxed text-muted md:text-base">
+                        <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
+                        <span>{bullet}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>

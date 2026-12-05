@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://athiwat.dev/sitemap-index.xml

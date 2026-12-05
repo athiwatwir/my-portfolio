@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HomePage from '../../components/HomePage.astro';
+
+const lang = 'th' as const;
+---
+
+<BaseLayout lang={lang}>
+  <HomePage lang={lang} />
+</BaseLayout>

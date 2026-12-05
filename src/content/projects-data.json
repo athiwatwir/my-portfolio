@@ -1,0 +1,212 @@
+[
+  {
+    "id": "tigerline-ferry",
+    "slug": "tigerline-ferry",
+    "featured": true,
+    "order": 1,
+    "technologies": ["Laravel", "API Integration", "MySQL", "2C2P", "Omise"],
+    "thumbnail": "/images/projects/tigerlineferry/tigerline-website.png",
+    "gallery": [
+      "/images/projects/tigerlineferry/tigerline-website.png",
+      "/images/projects/tigerlineferry/tigerline-app.png"
+    ],
+    "en": {
+      "title": "Tigerline Ferry",
+      "category": "Ferry Booking & Management System",
+      "summary": "A ferry booking and management system supporting sailing schedules, passenger ticket sales, and online payments.",
+      "overview": "A ferry booking and management system developed to support ferry operations. The system covers sailing schedule management, passenger ticket sales, and online payment integrations through 2C2P and Omise.",
+      "features": [
+        "Ferry sailing schedule management",
+        "Passenger ticket sales management",
+        "Online payment integration with 2C2P and Omise"
+      ]
+    },
+    "th": {
+      "title": "Tigerline Ferry",
+      "category": "ระบบจองและบริหารจัดการการเดินเรือ",
+      "summary": "ระบบจองและบริหารจัดการการเดินเรือ ครอบคลุมตารางเดินเรือ การจำหน่ายตั๋ว และการชำระเงินออนไลน์",
+      "overview": "ระบบจองและบริหารจัดการการเดินเรือ พัฒนาขึ้นเพื่อรองรับกระบวนการดำเนินงานของธุรกิจเรือโดยสาร ครอบคลุมการจัดการตารางเดินเรือ การจำหน่ายตั๋วโดยสาร และการเชื่อมต่อระบบชำระเงินออนไลน์ผ่าน 2C2P และ Omise",
+      "features": [
+        "จัดการตารางเดินเรือ",
+        "จัดการการจำหน่ายตั๋วโดยสาร",
+        "เชื่อมต่อระบบชำระเงินออนไลน์ผ่าน 2C2P และ Omise"
+      ]
+    }
+  },
+  {
+    "id": "sirilanta",
+    "slug": "sirilanta",
+    "featured": true,
+    "order": 2,
+    "technologies": ["Laravel", "API Integration", "MySQL", "2C2P", "Omise"],
+    "thumbnail": "/images/projects/sirilanta/sirilanta-route.png",
+    "gallery": [
+      "/images/projects/sirilanta/sirilanta-route.png",
+      "/images/projects/sirilanta/sirilanta-admin.png"
+    ],
+    "en": {
+      "title": "Sirilanta",
+      "category": "Ferry Booking & Management System",
+      "summary": "A ferry booking and management system for sailing schedules, ticket sales, and online payment workflows.",
+      "overview": "A ferry booking and management system developed to support ferry operations. The system covers sailing schedule management, passenger ticket sales, and online payment integrations through 2C2P and Omise.",
+      "features": [
+        "Ferry sailing schedule management",
+        "Passenger ticket sales management",
+        "Online payment integration with 2C2P and Omise"
+      ]
+    },
+    "th": {
+      "title": "Sirilanta",
+      "category": "ระบบจองและบริหารจัดการการเดินเรือ",
+      "summary": "ระบบจองและบริหารจัดการการเดินเรือสำหรับตารางเดินเรือ การจำหน่ายตั๋ว และการชำระเงินออนไลน์",
+      "overview": "ระบบจองและบริหารจัดการการเดินเรือ พัฒนาขึ้นเพื่อรองรับกระบวนการดำเนินงานของธุรกิจเรือโดยสาร ครอบคลุมการจัดการตารางเดินเรือ การจำหน่ายตั๋วโดยสาร และการเชื่อมต่อระบบชำระเงินออนไลน์ผ่าน 2C2P และ Omise",
+      "features": [
+        "จัดการตารางเดินเรือ",
+        "จัดการการจำหน่ายตั๋วโดยสาร",
+        "เชื่อมต่อระบบชำระเงินออนไลน์ผ่าน 2C2P และ Omise"
+      ]
+    }
+  },
+  {
+    "id": "clickclass",
+    "slug": "clickclass",
+    "featured": true,
+    "order": 3,
+    "technologies": [],
+    "thumbnail": "/images/projects/clickclass/clickclass-web.png",
+    "gallery": [
+      "/images/projects/clickclass/clickclass-web.png",
+      "/images/projects/clickclass/clickclass-admin.png"
+    ],
+    "en": {
+      "title": "Online Tutoring Platform",
+      "category": "Education / E-Learning Platform",
+      "summary": "An online tutoring platform for course administration, lesson management, and student information.",
+      "overview": "An online tutoring platform developed to support learning management, including course administration, lesson management, and student information management.",
+      "features": [
+        "Course management",
+        "Lesson management",
+        "Student information management"
+      ]
+    },
+    "th": {
+      "title": "แพลตฟอร์มการเรียนออนไลน์",
+      "category": "แพลตฟอร์มการศึกษา / E-Learning",
+      "summary": "แพลตฟอร์มการเรียนออนไลน์สำหรับจัดการคอร์ส บทเรียน และข้อมูลผู้เรียน",
+      "overview": "ระบบแพลตฟอร์มการเรียนออนไลน์ พัฒนาขึ้นเพื่อรองรับการบริหารจัดการการเรียนการสอน ครอบคลุมการจัดการคอร์สเรียน บทเรียน และข้อมูลผู้เรียน",
+      "features": [
+        "จัดการคอร์สเรียน",
+        "จัดการบทเรียน",
+        "จัดการข้อมูลผู้เรียน"
+      ]
+    }
+  },
+  {
+    "id": "lovethaihome",
+    "slug": "lovethaihome",
+    "featured": true,
+    "order": 4,
+    "technologies": [],
+    "thumbnail": "/images/projects/lovethaihome/web-01.png",
+    "gallery": [
+      "/images/projects/lovethaihome/web-01.png",
+      "/images/projects/lovethaihome/web-02.png",
+      "/images/projects/lovethaihome/lovethaihome-admin.png"
+    ],
+    "en": {
+      "title": "Lovethaihome",
+      "category": "Real Estate Platform",
+      "summary": "A real estate website and property management system for sale and rental listings.",
+      "overview": "Developed and maintained a real estate website and its property management system. The platform supports property information management, sale and rental listings, image management, and property data administration.",
+      "features": [
+        "Property asset information management",
+        "Property sale and rental listings",
+        "Property image management",
+        "Real estate data administration"
+      ]
+    },
+    "th": {
+      "title": "Lovethaihome",
+      "category": "แพลตฟอร์มอสังหาริมทรัพย์",
+      "summary": "เว็บไซต์และระบบจัดการสินทรัพย์อสังหาริมทรัพย์สำหรับประกาศขายและเช่า",
+      "overview": "พัฒนาและดูแลเว็บไซต์อสังหาริมทรัพย์ พร้อมระบบจัดการข้อมูลสินทรัพย์ รองรับการจัดการข้อมูลอสังหาริมทรัพย์ ประกาศขายและเช่า รวมถึงการจัดการรูปภาพและข้อมูลอสังหาริมทรัพย์",
+      "features": [
+        "จัดการข้อมูลสินทรัพย์อสังหาริมทรัพย์",
+        "จัดการประกาศขายและเช่า",
+        "จัดการรูปภาพอสังหาริมทรัพย์",
+        "จัดการข้อมูลประกาศและรายละเอียดทรัพย์สิน"
+      ]
+    }
+  },
+  {
+    "id": "wordpress-websites",
+    "slug": "wordpress-websites",
+    "featured": true,
+    "order": 5,
+    "technologies": ["WordPress", "WooCommerce"],
+    "thumbnail": "/images/projects/wordpress/wordpress-keysmith.png",
+    "gallery": [
+      "/images/projects/wordpress/wordpress-keysmith.png",
+      "/images/projects/wordpress/wordpress-fine-work.png",
+      "/images/projects/wordpress/wordpress-buddy-office.png"
+    ],
+    "en": {
+      "title": "WordPress Websites",
+      "category": "Corporate Website & E-Commerce",
+      "summary": "WordPress corporate and e-commerce websites for business presentation and online sales.",
+      "overview": "Developed WordPress corporate websites and e-commerce websites for business clients. The websites support business information presentation and online product sales.",
+      "features": [
+        "Corporate website development",
+        "Business information presentation",
+        "E-commerce website development",
+        "Online product sales support"
+      ]
+    },
+    "th": {
+      "title": "เว็บไซต์ WordPress",
+      "category": "เว็บไซต์องค์กรและ E-Commerce",
+      "summary": "เว็บไซต์ WordPress สำหรับองค์กรและ E-Commerce เพื่อนำเสนอธุรกิจและขายสินค้าออนไลน์",
+      "overview": "พัฒนาเว็บไซต์ WordPress สำหรับองค์กรและเว็บไซต์ E-Commerce ให้กับลูกค้าธุรกิจ รองรับการนำเสนอข้อมูลธุรกิจและการจำหน่ายสินค้าออนไลน์",
+      "features": [
+        "พัฒนาเว็บไซต์องค์กร",
+        "จัดทำเว็บไซต์นำเสนอข้อมูลธุรกิจ",
+        "พัฒนาเว็บไซต์ E-Commerce",
+        "รองรับการจำหน่ายสินค้าออนไลน์"
+      ]
+    }
+  },
+  {
+    "id": "orderpang",
+    "slug": "orderpang",
+    "featured": true,
+    "order": 6,
+    "technologies": ["LINE Messaging API", "Thailand Post API"],
+    "thumbnail": "/images/projects/orderpang/orderpang-01.png",
+    "gallery": [
+      "/images/projects/orderpang/orderpang-01.png",
+      "/images/projects/orderpang/orderpang-02.png"
+    ],
+    "en": {
+      "title": "Order Management System",
+      "category": "Business Management System",
+      "summary": "An internal order management system supporting operations, customer messaging, and shipment tracking.",
+      "overview": "An internal Order Management System developed to support e-commerce business operations. The system helps manage orders and integrates with LINE Messaging API for customer communications and Thailand Post API for shipment creation and delivery tracking.",
+      "features": [
+        "Internal order management for business operations",
+        "LINE Messaging API integration for customer communications",
+        "Thailand Post API integration for shipment creation and tracking"
+      ]
+    },
+    "th": {
+      "title": "ระบบจัดการคำสั่งซื้อ",
+      "category": "ระบบบริหารจัดการธุรกิจ",
+      "summary": "ระบบจัดการคำสั่งซื้อภายในธุรกิจ พร้อมการสื่อสารกับลูกค้าและการติดตามการจัดส่ง",
+      "overview": "ระบบจัดการคำสั่งซื้อ (Order Management System) พัฒนาขึ้นเพื่อรองรับการดำเนินงานของธุรกิจ E-Commerce ช่วยจัดการคำสั่งซื้อ และเชื่อมต่อ LINE Messaging API เพื่อสื่อสารกับลูกค้า รวมถึง API ของไปรษณีย์ไทย สำหรับสร้างและติดตามสถานะการจัดส่งสินค้า",
+      "features": [
+        "ระบบจัดการคำสั่งซื้อสำหรับใช้งานภายในธุรกิจ",
+        "เชื่อมต่อ LINE Messaging API เพื่อจัดการการสื่อสารกับลูกค้า",
+        "เชื่อมต่อ API ของไปรษณีย์ไทย เพื่อสร้างและติดตามสถานะการจัดส่งสินค้า"
+      ]
+    }
+  }
+]
