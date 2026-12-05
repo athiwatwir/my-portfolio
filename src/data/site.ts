@@ -10,8 +10,8 @@ export const profile = {
     th: 'Full-stack Developer | Software Engineer',
   },
   location: {
-    en: 'Chiang San, Chiang Rai, Thailand',
-    th: 'อำเภอเชียงแสน จังหวัดเชียงราย ประเทศไทย',
+    en: 'Chiang Mai / Chiang Rai, Thailand',
+    th: 'เชียงใหม่ / เชียงราย ประเทศไทย',
   },
   email: 'athiwat.wir@gmail.com',
   phone: '099-268-5988',
@@ -33,22 +33,28 @@ export const seo = {
 
 export const hero = {
   en: {
-    headline: 'Building Web Applications & Business Solutions.',
+    headline: 'Web Applications & Business Systems',
     summary:
-      'I develop scalable web applications, business systems and digital solutions from concept to production.',
+      'Portfolio of full-stack work across booking platforms, e-learning, analytics, e-commerce operations and API integrations — built with Laravel, Nuxt.js, Vue.js and MySQL.',
   },
   th: {
-    headline: 'พัฒนาเว็บแอปพลิเคชันและโซลูชันธุรกิจ',
+    headline: 'เว็บแอปพลิเคชันและระบบธุรกิจ',
     summary:
-      'พัฒนาเว็บแอปพลิเคชัน ระบบธุรกิจ และโซลูชันดิจิทัล ตั้งแต่แนวคิดไปจนถึงการนำไปใช้งานจริง',
+      'พอร์ตโฟลิโองาน Full-stack ครอบคลุมระบบจอง แพลตฟอร์มเรียนออนไลน์ Analytics งาน E-Commerce และการเชื่อมต่อ API ด้วย Laravel, Nuxt.js, Vue.js และ MySQL',
   },
 } as const;
 
 export const socialLinks = [
-  { id: 'github', label: 'GitHub', url: null },
-  { id: 'linkedin', label: 'LinkedIn', url: null },
-  { id: 'facebook', label: 'Facebook', url: null },
-  { id: 'line', label: 'LINE', url: null },
+  {
+    id: 'github',
+    label: 'GitHub',
+    url: 'https://github.com/Athiwat-show-time',
+  },
+  {
+    id: 'linkedin',
+    label: 'LinkedIn',
+    url: 'https://www.linkedin.com/in/athiwat-wir',
+  },
 ] as const;
 
 export const resumes = {
@@ -142,37 +148,55 @@ export const expertise = {
 
 export const skills = {
   en: [
-    { category: 'Backend', items: ['PHP', 'Laravel'] },
+    { category: 'Backend', icon: 'server', items: ['PHP', 'Laravel'] },
     {
       category: 'Frontend',
+      icon: 'layout',
       items: ['JavaScript', 'Vue.js', 'Nuxt.js', 'HTML', 'CSS', 'Tailwind CSS'],
     },
-    { category: 'Database', items: ['MySQL'] },
-    { category: 'CMS', items: ['WordPress'] },
+    { category: 'Database', icon: 'database', items: ['MySQL'] },
+    { category: 'CMS', icon: 'globe', items: ['WordPress'] },
     {
       category: 'Infrastructure',
+      icon: 'cloud',
       items: ['Linux', 'Cloudflare', 'Server Management', 'Deployment'],
     },
     {
       category: 'Other',
-      items: ['REST API', 'API Integration', 'Git', 'ERP / Business Systems'],
+      icon: 'sparkles',
+      items: [
+        'REST API',
+        'API Integration',
+        'Git',
+        'ERP / Business Systems',
+        'AI-Assisted Development',
+      ],
     },
   ],
   th: [
-    { category: 'Backend', items: ['PHP', 'Laravel'] },
+    { category: 'Backend', icon: 'server', items: ['PHP', 'Laravel'] },
     {
       category: 'Frontend',
+      icon: 'layout',
       items: ['JavaScript', 'Vue.js', 'Nuxt.js', 'HTML', 'CSS', 'Tailwind CSS'],
     },
-    { category: 'Database', items: ['MySQL'] },
-    { category: 'CMS', items: ['WordPress'] },
+    { category: 'Database', icon: 'database', items: ['MySQL'] },
+    { category: 'CMS', icon: 'globe', items: ['WordPress'] },
     {
       category: 'Infrastructure',
+      icon: 'cloud',
       items: ['Linux', 'Cloudflare', 'Server Management', 'Deployment'],
     },
     {
       category: 'อื่นๆ',
-      items: ['REST API', 'API Integration', 'Git', 'ERP / Business Systems'],
+      icon: 'sparkles',
+      items: [
+        'REST API',
+        'API Integration',
+        'Git',
+        'ERP / Business Systems',
+        'AI-Assisted Development',
+      ],
     },
   ],
 } as const;
@@ -191,6 +215,56 @@ export type ExperienceItem = {
 export const experience: Record<Lang, ExperienceItem[]> = {
   en: [
     {
+      company: 'Self-Employed | Freelance',
+      period: '2017–2026',
+      roles: [
+        {
+          title: 'Freelance Software Development',
+          bullets: [
+            'Developed full-stack web applications using Laravel for backend APIs and Nuxt.js for frontend applications.',
+            'Designed and implemented RESTful APIs and database structures.',
+            'Integrated applications with external services, including payment gateways and third-party APIs.',
+            'Developed business management systems, booking systems, and e-commerce websites.',
+          ],
+        },
+        {
+          title: 'E-Commerce Business & Operations',
+          bullets: [
+            'Operated an import business sourcing products from China, covering product procurement, sales, and business operations.',
+            'Planned and managed advertising campaigns through Facebook and TikTok.',
+            'Developed an internal Order Management System for business operations.',
+            'Integrated LINE Messaging API to manage customer communications.',
+            'Integrated Thailand Post API to create shipments and track delivery statuses.',
+          ],
+        },
+      ],
+    },
+    {
+      company: 'Aware Corporation Limited (CNX)',
+      period: '2012–2017',
+      roles: [
+        {
+          title: 'Software Engineer',
+          bullets: [
+            'Developed and customized ERP solutions using Openbravo ERP.',
+            'Developed business and accounting functions, including quotations, billing documents, and invoices.',
+            'Created financial reports, including Profit & Loss reports.',
+            'Designed and managed databases for ERP applications.',
+            'Analyzed business processes and improved workflows to support organizational operations.',
+          ],
+        },
+        {
+          title: 'Software Tester / Test Automation',
+          bullets: [
+            'Designed and developed a test automation management system using CakePHP.',
+            'Built web-based tools for creating, managing, and executing test cases.',
+            'Developed user interaction simulations to reproduce data entry and user workflows.',
+            'Integrated Selenium WebDriver to automate browser-based testing.',
+          ],
+        },
+      ],
+    },
+    {
       company: 'Aware Corporation Limited (BKK)',
       period: '2011',
       roles: [
@@ -206,58 +280,58 @@ export const experience: Record<Lang, ExperienceItem[]> = {
         },
       ],
     },
-    {
-      company: 'Aware Corporation Limited (CNX)',
-      period: '2012–2017',
-      roles: [
-        {
-          title: 'Software Tester / Test Automation',
-          bullets: [
-            'Designed and developed a test automation management system using CakePHP.',
-            'Built web-based tools for creating, managing, and executing test cases.',
-            'Developed user interaction simulations to reproduce data entry and user workflows.',
-            'Integrated Selenium WebDriver to automate browser-based testing.',
-          ],
-        },
-        {
-          title: 'Software Engineer',
-          bullets: [
-            'Developed and customized ERP solutions using Openbravo ERP.',
-            'Developed business and accounting functions, including quotations, billing documents, and invoices.',
-            'Created financial reports, including Profit & Loss reports.',
-            'Designed and managed databases for ERP applications.',
-            'Analyzed business processes and improved workflows to support organizational operations.',
-          ],
-        },
-      ],
-    },
+  ],
+  th: [
     {
       company: 'Self-Employed | Freelance',
       period: '2017–2026',
       roles: [
         {
-          title: 'E-Commerce Business & Operations',
+          title: 'Freelance Software Development',
           bullets: [
-            'Operated an import business sourcing products from China, covering product procurement, sales, and business operations.',
-            'Planned and managed advertising campaigns through Facebook and TikTok.',
-            'Developed an internal Order Management System for business operations.',
-            'Integrated LINE Messaging API to manage customer communications.',
-            'Integrated Thailand Post API to create shipments and track delivery statuses.',
+            'พัฒนาระบบ Web Application แบบ Full-stack โดยใช้ Laravel สำหรับ Backend API และ Nuxt.js สำหรับ Frontend',
+            'ออกแบบและพัฒนา RESTful API รวมถึงโครงสร้างฐานข้อมูล',
+            'เชื่อมต่อระบบกับบริการภายนอก เช่น Payment Gateway และ Third-party API',
+            'พัฒนาระบบบริหารจัดการธุรกิจ ระบบจองบริการ และเว็บไซต์ E-Commerce',
           ],
         },
         {
-          title: 'Freelance Software Development',
+          title: 'E-Commerce Business & Operations',
           bullets: [
-            'Developed full-stack web applications using Laravel for backend APIs and Nuxt.js for frontend applications.',
-            'Designed and implemented RESTful APIs and database structures.',
-            'Integrated applications with external services, including payment gateways and third-party APIs.',
-            'Developed business management systems, booking systems, and e-commerce websites.',
+            'ดำเนินธุรกิจนำเข้าสินค้าจากประเทศจีน ตั้งแต่การจัดหาสินค้า การขาย และบริหารจัดการธุรกิจ',
+            'วางแผนและบริหารแคมเปญโฆษณาผ่าน Facebook และ TikTok',
+            'พัฒนาระบบจัดการคำสั่งซื้อ (Order Management System) สำหรับใช้งานภายในธุรกิจ',
+            'เชื่อมต่อ LINE Messaging API เพื่อจัดการการสื่อสารกับลูกค้า',
+            'เชื่อมต่อ API ของไปรษณีย์ไทย เพื่อสร้างและติดตามสถานะการจัดส่งสินค้า',
           ],
         },
       ],
     },
-  ],
-  th: [
+    {
+      company: 'Aware Corporation Limited (CNX)',
+      period: '2012–2017',
+      roles: [
+        {
+          title: 'Software Engineer',
+          bullets: [
+            'พัฒนาและปรับแต่งระบบ ERP ด้วย Openbravo ERP',
+            'พัฒนาระบบบัญชี ใบเสนอราคา ใบวางบิล และใบแจ้งหนี้',
+            'พัฒนารายงานทางการเงิน เช่น งบกำไรขาดทุน (Profit & Loss)',
+            'ออกแบบและจัดการฐานข้อมูลสำหรับระบบ ERP',
+            'วิเคราะห์กระบวนการทางธุรกิจและปรับปรุง Workflow ให้รองรับการทำงานขององค์กร',
+          ],
+        },
+        {
+          title: 'Software Tester / Test Automation',
+          bullets: [
+            'ออกแบบและพัฒนาระบบบริหารจัดการการทดสอบอัตโนมัติด้วย CakePHP',
+            'พัฒนาเครื่องมือสำหรับสร้าง จัดการ และสั่งรัน Test Case ผ่าน Web Application',
+            'พัฒนาระบบจำลองการกรอกข้อมูลและการทำงานของผู้ใช้งาน',
+            'เชื่อมต่อ Selenium WebDriver เพื่อทดสอบการทำงานผ่านเว็บเบราว์เซอร์แบบอัตโนมัติ',
+          ],
+        },
+      ],
+    },
     {
       company: 'Aware Corporation Limited (BKK)',
       period: '2011',
@@ -270,56 +344,6 @@ export const experience: Record<Lang, ExperienceItem[]> = {
             'ดำเนินการทดสอบ บันทึกผล และรายงานข้อผิดพลาดของซอฟต์แวร์',
             'ทดสอบและตรวจรับระบบร่วมกับผู้ใช้งานจริง (User Acceptance Testing: UAT)',
             'ประสานงานกับผู้ใช้งานเพื่อรวบรวมข้อเสนอแนะและยืนยันความพร้อมก่อนนำระบบไปใช้งาน',
-          ],
-        },
-      ],
-    },
-    {
-      company: 'Aware Corporation Limited (CNX)',
-      period: '2012–2017',
-      roles: [
-        {
-          title: 'Software Tester / Test Automation',
-          bullets: [
-            'ออกแบบและพัฒนาระบบบริหารจัดการการทดสอบอัตโนมัติด้วย CakePHP',
-            'พัฒนาเครื่องมือสำหรับสร้าง จัดการ และสั่งรัน Test Case ผ่าน Web Application',
-            'พัฒนาระบบจำลองการกรอกข้อมูลและการทำงานของผู้ใช้งาน',
-            'เชื่อมต่อ Selenium WebDriver เพื่อทดสอบการทำงานผ่านเว็บเบราว์เซอร์แบบอัตโนมัติ',
-          ],
-        },
-        {
-          title: 'Software Engineer',
-          bullets: [
-            'พัฒนาและปรับแต่งระบบ ERP ด้วย Openbravo ERP',
-            'พัฒนาระบบบัญชี ใบเสนอราคา ใบวางบิล และใบแจ้งหนี้',
-            'พัฒนารายงานทางการเงิน เช่น งบกำไรขาดทุน (Profit & Loss)',
-            'ออกแบบและจัดการฐานข้อมูลสำหรับระบบ ERP',
-            'วิเคราะห์กระบวนการทางธุรกิจและปรับปรุง Workflow ให้รองรับการทำงานขององค์กร',
-          ],
-        },
-      ],
-    },
-    {
-      company: 'Self-Employed | Freelance',
-      period: '2017–2026',
-      roles: [
-        {
-          title: 'E-Commerce Business & Operations',
-          bullets: [
-            'ดำเนินธุรกิจนำเข้าสินค้าจากประเทศจีน ตั้งแต่การจัดหาสินค้า การขาย และบริหารจัดการธุรกิจ',
-            'วางแผนและบริหารแคมเปญโฆษณาผ่าน Facebook และ TikTok',
-            'พัฒนาระบบจัดการคำสั่งซื้อ (Order Management System) สำหรับใช้งานภายในธุรกิจ',
-            'เชื่อมต่อ LINE Messaging API เพื่อจัดการการสื่อสารกับลูกค้า',
-            'เชื่อมต่อ API ของไปรษณีย์ไทย เพื่อสร้างและติดตามสถานะการจัดส่งสินค้า',
-          ],
-        },
-        {
-          title: 'Freelance Software Development',
-          bullets: [
-            'พัฒนาระบบ Web Application แบบ Full-stack โดยใช้ Laravel สำหรับ Backend API และ Nuxt.js สำหรับ Frontend',
-            'ออกแบบและพัฒนา RESTful API รวมถึงโครงสร้างฐานข้อมูล',
-            'เชื่อมต่อระบบกับบริการภายนอก เช่น Payment Gateway และ Third-party API',
-            'พัฒนาระบบบริหารจัดการธุรกิจ ระบบจองบริการ และเว็บไซต์ E-Commerce',
           ],
         },
       ],
@@ -343,73 +367,87 @@ export const education = {
 export const services = {
   en: [
     {
+      icon: 'monitor',
       title: 'Website Development',
       description:
-        'Professional websites for business presentation, marketing and online presence.',
+        'Corporate and marketing websites for business presentation and online presence.',
     },
     {
+      icon: 'layers',
       title: 'Web Application Development',
       description:
         'Full-stack web applications tailored to business requirements and workflows.',
     },
     {
+      icon: 'code',
       title: 'Backend & API Development',
       description:
         'Backend services, RESTful APIs, application logic and third-party integrations.',
     },
     {
+      icon: 'briefcase',
       title: 'Business Management Systems',
       description:
-        'Custom systems that support operations, workflows, order management and administration.',
+        'Custom systems for operations, workflows, order management and administration.',
     },
     {
+      icon: 'database',
       title: 'Database Design',
       description:
-        'Database structure planning and implementation to support reliable business applications.',
+        'Database structure planning and implementation for reliable business applications.',
     },
     {
+      icon: 'server',
       title: 'Server Management & Deployment',
       description:
         'Linux server management, Cloudflare configuration and application deployment.',
     },
     {
+      icon: 'globe',
       title: 'WordPress Development',
       description:
-        'Corporate websites and e-commerce websites using WordPress and WooCommerce.',
+        'Corporate websites and e-commerce sites using WordPress and WooCommerce.',
     },
   ],
   th: [
     {
+      icon: 'monitor',
       title: 'พัฒนาเว็บไซต์',
       description:
-        'พัฒนาเว็บไซต์สำหรับนำเสนอธุรกิจ การตลาด และการสื่อสารออนไลน์',
+        'พัฒนาเว็บไซต์องค์กรและเว็บไซต์นำเสนอธุรกิจสำหรับการสื่อสารออนไลน์',
     },
     {
+      icon: 'layers',
       title: 'พัฒนา Web Application',
       description:
         'พัฒนาเว็บแอปพลิเคชันแบบ Full-stack ให้เหมาะกับความต้องการและกระบวนการทำงานของธุรกิจ',
     },
     {
+      icon: 'code',
       title: 'พัฒนา Backend และ API',
       description:
         'พัฒนาระบบ Backend, RESTful API ตรรกะการทำงานของระบบ และการเชื่อมต่อบริการภายนอก',
     },
     {
+      icon: 'briefcase',
       title: 'พัฒนาระบบบริหารจัดการธุรกิจ',
       description:
         'พัฒนาระบบสนับสนุนการดำเนินงาน Workflow การจัดการคำสั่งซื้อ และงานหลังบ้าน',
     },
     {
+      icon: 'database',
       title: 'ออกแบบฐานข้อมูล',
       description:
         'วางแผนและออกแบบโครงสร้างฐานข้อมูลเพื่อรองรับระบบธุรกิจอย่างมีประสิทธิภาพ',
     },
     {
+      icon: 'server',
       title: 'ดูแล Server และ Deployment',
       description:
         'จัดการ Linux Server ตั้งค่า Cloudflare และนำแอปพลิเคชันขึ้นใช้งาน',
     },
     {
+      icon: 'globe',
       title: 'พัฒนาเว็บไซต์ WordPress',
       description:
         'พัฒนาเว็บไซต์องค์กรและเว็บไซต์ E-Commerce ด้วย WordPress และ WooCommerce',
@@ -417,16 +455,83 @@ export const services = {
   ],
 } as const;
 
-export const contact = {
+export const aiAssistance = {
   en: {
-    title: "Let's Build Something Useful.",
+    eyebrow: 'AI-Assisted Development',
+    title: 'How I Use AI in Real Work',
     summary:
-      'Have a project, a business challenge, or a development opportunity? Feel free to get in touch.',
+      'I use AI as a productivity partner in software development — to move faster, explore options and improve quality — while keeping architecture decisions, business logic and final delivery under human control.',
+    items: [
+      {
+        title: 'Faster Development',
+        description:
+          'Use AI to draft code, generate boilerplate and accelerate repetitive implementation so more time can focus on business logic and system quality.',
+        image: '/images/ai/ai-coding.jpg',
+      },
+      {
+        title: 'Debugging & Problem Solving',
+        description:
+          'Use AI to analyze errors, compare possible causes and explore fix options faster when troubleshooting backend, frontend or integration issues.',
+        image: '/images/ai/ai-debugging.jpg',
+      },
+      {
+        title: 'System Design Support',
+        description:
+          'Use AI to brainstorm architecture options, API flow ideas and database structure approaches before validating the best fit for the business.',
+        image: '/images/ai/ai-architecture.jpg',
+      },
+      {
+        title: 'Docs & Requirements Clarity',
+        description:
+          'Use AI to refine requirements, summarize workflows and draft clearer technical notes or implementation checklists for smoother delivery.',
+        image: '/images/ai/ai-docs.jpg',
+      },
+    ],
   },
   th: {
-    title: 'มาร่วมพัฒนาระบบที่ตอบโจทย์ธุรกิจไปด้วยกัน',
+    eyebrow: 'AI-Assisted Development',
+    title: 'ใช้ AI ช่วยงานพัฒนาอย่างไร',
     summary:
-      'หากคุณมีโปรเจกต์ที่ต้องการพัฒนา กำลังมองหานักพัฒนาซอฟต์แวร์ หรือมีแนวคิดที่ต้องการต่อยอดเป็นระบบ สามารถติดต่อพูดคุยได้',
+      'ผมใช้ AI เป็นคู่คิดและตัวช่วยเพิ่มประสิทธิภาพในการพัฒนาซอฟต์แวร์ เพื่อทำงานได้เร็วขึ้น สำรวจทางเลือกได้มากขึ้น และยกระดับคุณภาพงาน โดยยังคงตัดสินใจด้านสถาปัตยกรรม Business Logic และการส่งมอบด้วยตัวเอง',
+    items: [
+      {
+        title: 'เร่งการพัฒนาโค้ด',
+        description:
+          'ใช้ AI ช่วยร่างโค้ด สร้าง boilerplate และลดงานซ้ำซ้อน เพื่อให้โฟกัสกับ Business Logic และคุณภาพของระบบได้มากขึ้น',
+        image: '/images/ai/ai-coding.jpg',
+      },
+      {
+        title: 'วิเคราะห์ปัญหาและ Debug',
+        description:
+          'ใช้ AI ช่วยวิเคราะห์ error สำรวจสาเหตุที่เป็นไปได้ และเปรียบเทียบแนวทางแก้ปัญหา เมื่อเจอประเด็นฝั่ง Backend, Frontend หรือ Integration',
+        image: '/images/ai/ai-debugging.jpg',
+      },
+      {
+        title: 'ช่วยคิดออกแบบระบบ',
+        description:
+          'ใช้ AI เป็นตัวช่วย brainstorm แนวทาง Architecture, API flow และโครงสร้างฐานข้อมูล ก่อนคัดเลือกแนวทางที่เหมาะกับธุรกิจจริง',
+        image: '/images/ai/ai-architecture.jpg',
+      },
+      {
+        title: 'จัดระเบียบเอกสารและ Requirement',
+        description:
+          'ใช้ AI ช่วยสรุปความต้องการ จัดระเบียบ Workflow และร่างบันทึกทางเทคนิคหรือ checklist เพื่อให้การพัฒนาและส่งมอบชัดเจนขึ้น',
+        image: '/images/ai/ai-docs.jpg',
+      },
+    ],
+  },
+} as const;
+
+export const contact = {
+  en: {
+    title: 'Contact & Profiles',
+    summary:
+      'Email, phone, and professional profiles for this portfolio.',
+  },
+  th: {
+    title: 'ติดต่อและโปรไฟล์',
+    summary:
+      'ช่องทางติดต่อและโปรไฟล์สำหรับพอร์ตโฟลิโอนี้',
   },
 } as const;
 

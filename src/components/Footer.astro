@@ -1,7 +1,8 @@
 ---
 import { getRelativeLocaleUrl } from 'astro:i18n';
+import { Github, Linkedin } from 'lucide-astro';
 import { t, type Lang } from '../i18n/ui';
-import { profile } from '../data/site';
+import { profile, socialLinks } from '../data/site';
 
 interface Props {
   lang: Lang;
@@ -13,7 +14,7 @@ const year = new Date().getFullYear();
 
 <footer class="border-t border-border bg-surface py-10">
   <div
-    class="container-page flex flex-col gap-4 md:flex-row md:items-center md:justify-between"
+    class="container-page flex flex-col gap-6 md:flex-row md:items-center md:justify-between"
   >
     <div>
       <a
@@ -23,9 +24,35 @@ const year = new Date().getFullYear();
         {profile.brand}
       </a>
       <p class="mt-2 text-sm text-muted">{profile.title[lang]}</p>
+      <p class="mt-1 text-sm text-muted">{profile.location[lang]}</p>
     </div>
-    <p class="text-sm text-muted">
-      © {year} {profile.name[lang]}. {t(lang, 'footer.rights')}
-    </p>
+
+    <div class="flex flex-col gap-4 md:items-end">
+      <ul class="flex flex-wrap gap-2">
+        {
+          socialLinks.map((item) => (
+            <li>
+              <a
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-lg border border-border bg-white px-3 py-2 text-sm font-medium text-primary hover:border-accent hover:text-accent"
+                aria-label={item.label}
+              >
+                {item.id === 'github' ? (
+                  <Github class="h-4 w-4 text-accent" />
+                ) : (
+                  <Linkedin class="h-4 w-4 text-accent" />
+                )}
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="text-sm text-muted">
+        © {year} {profile.name[lang]}. {t(lang, 'footer.rights')}
+      </p>
+    </div>
   </div>
 </footer>

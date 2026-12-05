@@ -535,6 +535,44 @@ application deployment.
 
 ------------------------------------------------------------------------
 
+## 8.1 AI-Assisted Development
+
+> Portfolio positioning based on AI-assisted development as part of the
+> working process. AI is used as a productivity partner, while architecture
+> decisions, business logic and final delivery remain human-led.
+
+### English
+
+**How I Use AI in Real Work**
+
+I use AI as a productivity partner in software development — to move
+faster, explore options and improve quality — while keeping architecture
+decisions, business logic and final delivery under human control.
+
+- **Faster Development:** Draft code, generate boilerplate and accelerate
+  repetitive implementation.
+- **Debugging & Problem Solving:** Analyze errors and explore fix options
+  for backend, frontend or integration issues.
+- **System Design Support:** Brainstorm architecture options, API flows
+  and database structure approaches.
+- **Docs & Requirements Clarity:** Refine requirements, summarize
+  workflows and draft clearer technical notes.
+
+### ภาษาไทย
+
+**ใช้ AI ช่วยงานพัฒนาอย่างไร**
+
+ใช้ AI เป็นคู่คิดและตัวช่วยเพิ่มประสิทธิภาพในการพัฒนาซอฟต์แวร์
+เพื่อทำงานได้เร็วขึ้น สำรวจทางเลือกได้มากขึ้น และยกระดับคุณภาพงาน
+โดยยังคงตัดสินใจด้านสถาปัตยกรรม Business Logic และการส่งมอบด้วยตัวเอง
+
+- **เร่งการพัฒนาโค้ด:** ช่วยร่างโค้ด สร้าง boilerplate และลดงานซ้ำซ้อน
+- **วิเคราะห์ปัญหาและ Debug:** ช่วยวิเคราะห์ error และแนวทางแก้ปัญหา
+- **ช่วยคิดออกแบบระบบ:** brainstorm Architecture, API flow และโครงสร้างฐานข้อมูล
+- **จัดระเบียบเอกสารและ Requirement:** สรุปความต้องการและร่างบันทึกทางเทคนิค
+
+------------------------------------------------------------------------
+
 ## 9. Contact
 
 ### English

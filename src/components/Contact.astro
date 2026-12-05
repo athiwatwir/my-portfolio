@@ -1,8 +1,14 @@
 ---
-import { Download, Mail, MapPin, Phone } from 'lucide-astro';
+import {
+  Github,
+  Linkedin,
+  Mail,
+  MapPin,
+  Phone,
+} from 'lucide-astro';
 import SectionHeading from './SectionHeading.astro';
 import { t, type Lang } from '../i18n/ui';
-import { contact, profile, resumes, socialLinks } from '../data/site';
+import { contact, profile, socialLinks } from '../data/site';
 
 interface Props {
   lang: Lang;
@@ -10,7 +16,8 @@ interface Props {
 
 const { lang } = Astro.props;
 const content = contact[lang];
-const resumeUrl = resumes[lang];
+const linkedin = socialLinks.find((item) => item.id === 'linkedin');
+const github = socialLinks.find((item) => item.id === 'github');
 ---
 
 <section id="contact" class="section-space">
@@ -26,35 +33,49 @@ const resumeUrl = resumes[lang];
 
           <div class="mt-8 flex flex-wrap gap-3">
             <a href={`mailto:${profile.email}`} class="btn-primary">
+              <Mail class="h-4 w-4" />
               {t(lang, 'contact.cta.primary')}
             </a>
-            <a
-              href={`mailto:${profile.email}?subject=Project%20Discussion`}
-              class="btn-secondary"
-            >
-              {t(lang, 'contact.cta.secondary')}
-            </a>
+            {
+              linkedin?.url ? (
+                <a
+                  href={linkedin.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-secondary"
+                >
+                  <Linkedin class="h-4 w-4" />
+                  {t(lang, 'contact.cta.secondary')}
+                </a>
+              ) : null
+            }
           </div>
 
           <div class="mt-10">
             <p class="text-xs font-semibold uppercase tracking-[0.16em] text-muted">
-              {t(lang, 'contact.resume')}
+              {t(lang, 'contact.social')}
             </p>
-            <div class="mt-3 flex flex-wrap gap-3">
+            <ul class="mt-3 flex flex-wrap gap-2">
               {
-                resumeUrl ? (
-                  <a href={resumeUrl} class="btn-secondary" download>
-                    <Download class="h-4 w-4" />
-                    {t(lang, 'hero.cta.resume')}
-                  </a>
-                ) : (
-                  <span class="btn-secondary cursor-not-allowed opacity-60" aria-disabled="true">
-                    <Download class="h-4 w-4" />
-                    {t(lang, 'hero.cta.resumeSoon')}
-                  </span>
-                )
+                socialLinks.map((item) => (
+                  <li>
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-2 rounded-lg border border-border bg-white px-3 py-2 text-sm font-medium text-primary hover:border-accent hover:text-accent"
+                    >
+                      {item.id === 'github' ? (
+                        <Github class="h-4 w-4 text-accent" />
+                      ) : (
+                        <Linkedin class="h-4 w-4 text-accent" />
+                      )}
+                      {item.label}
+                    </a>
+                  </li>
+                ))
               }
-            </div>
+            </ul>
           </div>
         </div>
 
@@ -93,41 +114,25 @@ const resumeUrl = resumes[lang];
                 {profile.location[lang]}
               </p>
             </li>
+            {
+              github?.url ? (
+                <li>
+                  <p class="text-xs font-semibold uppercase tracking-[0.16em] text-muted">
+                    GitHub
+                  </p>
+                  <a
+                    href={github.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mt-2 inline-flex items-center gap-2 text-base font-medium text-primary hover:text-accent"
+                  >
+                    <Github class="h-4 w-4 text-accent" />
+                    Athiwat-show-time
+                  </a>
+                </li>
+              ) : null
+            }
           </ul>
-
-          <div class="mt-8 border-t border-border pt-6">
-            <p class="text-xs font-semibold uppercase tracking-[0.16em] text-muted">
-              {t(lang, 'contact.social')}
-            </p>
-            <ul class="mt-3 flex flex-wrap gap-2">
-              {
-                socialLinks.map((item) =>
-                  item.url ? (
-                    <li>
-                      <a
-                        href={item.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="inline-flex rounded-lg border border-border bg-white px-3 py-2 text-sm font-medium text-primary hover:border-accent hover:text-accent"
-                      >
-                        {item.label}
-                      </a>
-                    </li>
-                  ) : (
-                    <li>
-                      <span
-                        class="inline-flex rounded-lg border border-dashed border-border-strong px-3 py-2 text-sm text-muted"
-                        title={t(lang, 'contact.placeholder')}
-                      >
-                        {item.label}
-                      </span>
-                    </li>
-                  ),
-                )
-              }
-            </ul>
-            <p class="mt-3 text-xs text-muted">{t(lang, 'contact.placeholder')}</p>
-          </div>
         </div>
       </div>
     </div>

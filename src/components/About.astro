@@ -1,7 +1,8 @@
 ---
+import { GraduationCap, MapPin } from 'lucide-astro';
 import SectionHeading from './SectionHeading.astro';
 import { t, type Lang } from '../i18n/ui';
-import { about, education } from '../data/site';
+import { about, education, profile } from '../data/site';
 
 interface Props {
   lang: Lang;
@@ -24,13 +25,28 @@ const edu = education[lang];
       </div>
     </div>
 
-    <aside class="reveal surface p-6 md:p-8">
-      <p class="eyebrow">{lang === 'th' ? 'การศึกษา' : 'Education'}</p>
-      <h3 class="mt-4 font-display text-xl font-semibold text-primary">
-        {edu.degree}
-      </h3>
-      <p class="mt-3 text-muted">{edu.school}</p>
-      <p class="mt-2 text-sm font-medium text-accent">{edu.period}</p>
+    <aside class="reveal space-y-4">
+      <div class="surface p-6 md:p-8">
+        <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-accent/10 text-accent">
+          <GraduationCap class="h-5 w-5" />
+        </div>
+        <p class="eyebrow mt-5">{lang === 'th' ? 'การศึกษา' : 'Education'}</p>
+        <h3 class="mt-4 font-display text-xl font-semibold text-primary">
+          {edu.degree}
+        </h3>
+        <p class="mt-3 text-muted">{edu.school}</p>
+        <p class="mt-2 text-sm font-medium text-accent">{edu.period}</p>
+      </div>
+
+      <div class="surface p-6 md:p-8">
+        <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-accent/10 text-accent">
+          <MapPin class="h-5 w-5" />
+        </div>
+        <p class="eyebrow mt-5">{t(lang, 'contact.location')}</p>
+        <p class="mt-4 text-base font-medium text-primary">
+          {profile.location[lang]}
+        </p>
+      </div>
     </aside>
   </div>
 </section>

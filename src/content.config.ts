@@ -1,5 +1,5 @@
 import { defineCollection } from 'astro:content';
-import { file } from 'astro/loaders';
+import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const localizedText = z.object({
@@ -16,7 +16,16 @@ const localizedText = z.object({
 });
 
 const projects = defineCollection({
-  loader: file('./src/content/projects-data.json'),
+  loader: glob({
+    base: './src/content/projects',
+    pattern: '**/project_info.md',
+    generateId: ({ entry, data }) => {
+      if (typeof data.slug === 'string' && data.slug.length > 0) {
+        return data.slug;
+      }
+      return entry.replace(/\/project_info\.md$/i, '');
+    },
+  }),
   schema: z.object({
     slug: z.string(),
     featured: z.boolean().default(true),
