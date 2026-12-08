@@ -8,10 +8,10 @@ technologies:
   - MySQL
   - 2C2P
   - Omise
-thumbnail: /images/projects/sirilanta/sirilanta-route.png
+thumbnail: /images/projects/sirilanta/cover.webp
 gallery:
-  - /images/projects/sirilanta/sirilanta-route.png
-  - /images/projects/sirilanta/sirilanta-admin.png
+  - /images/projects/sirilanta/sirilanta-route.webp
+  - /images/projects/sirilanta/sirilanta-admin.webp
 en:
   title: Sirilanta
   category: "Ferry Booking & Management System"

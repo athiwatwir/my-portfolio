@@ -6,10 +6,10 @@ technologies:
   - Backend API
   - Frontend Web Application
   - Cloudflare R2
-thumbnail: /images/projects/clickclass/clickclass-web.png
+thumbnail: /images/projects/clickclass/cover.webp
 gallery:
-  - /images/projects/clickclass/clickclass-web.png
-  - /images/projects/clickclass/clickclass-admin.png
+  - /images/projects/clickclass/clickclass-web.webp
+  - /images/projects/clickclass/clickclass-admin.webp
 en:
   title: ClickClass Tutor
   category: Education / E-Learning Platform

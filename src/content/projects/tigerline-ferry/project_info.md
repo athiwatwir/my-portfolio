@@ -8,10 +8,10 @@ technologies:
   - MySQL
   - 2C2P
   - Omise
-thumbnail: /images/projects/tigerlineferry/tigerline-website.png
+thumbnail: /images/projects/tigerlineferry/cover.webp
 gallery:
-  - /images/projects/tigerlineferry/tigerline-website.png
-  - /images/projects/tigerlineferry/tigerline-app.png
+  - /images/projects/tigerlineferry/tigerline-website.webp
+  - /images/projects/tigerlineferry/tigerline-app.webp
 en:
   title: Tigerline Ferry
   category: "Ferry Booking & Management System"

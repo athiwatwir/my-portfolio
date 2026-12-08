@@ -216,7 +216,7 @@ export const experience: Record<Lang, ExperienceItem[]> = {
   en: [
     {
       company: 'Self-Employed | Freelance',
-      period: '2017–2026',
+      period: '2017–Present',
       roles: [
         {
           title: 'Freelance Software Development',
@@ -241,7 +241,7 @@ export const experience: Record<Lang, ExperienceItem[]> = {
     },
     {
       company: 'Aware Corporation Limited (CNX)',
-      period: '2012–2017',
+      period: '2013–2017',
       roles: [
         {
           title: 'Software Engineer',
@@ -266,7 +266,7 @@ export const experience: Record<Lang, ExperienceItem[]> = {
     },
     {
       company: 'Aware Corporation Limited (BKK)',
-      period: '2011',
+      period: '2012',
       roles: [
         {
           title: 'Software Tester',
@@ -284,7 +284,7 @@ export const experience: Record<Lang, ExperienceItem[]> = {
   th: [
     {
       company: 'Self-Employed | Freelance',
-      period: '2017–2026',
+      period: '2017–Present',
       roles: [
         {
           title: 'Freelance Software Development',
@@ -309,7 +309,7 @@ export const experience: Record<Lang, ExperienceItem[]> = {
     },
     {
       company: 'Aware Corporation Limited (CNX)',
-      period: '2012–2017',
+      period: '2013–2017',
       roles: [
         {
           title: 'Software Engineer',
@@ -334,7 +334,7 @@ export const experience: Record<Lang, ExperienceItem[]> = {
     },
     {
       company: 'Aware Corporation Limited (BKK)',
-      period: '2011',
+      period: '2012',
       roles: [
         {
           title: 'Software Tester',
